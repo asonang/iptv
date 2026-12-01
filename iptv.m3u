@@ -921,16 +921,24 @@ https://hello.ooo0ooo.top/live/4621492.m3u8
 https://play.aarray.cn/rrty/hd-zh-1-4621492_gqzm.m3u8?auth_key=1796130582-0-0-1008131a89d0cddf74a6b8bc443b88bd
 #EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [亚冠精英赛]北京国安 VS 拉查武里20:15[线路C5]
 https://live1.hztx2020.com/live/14338903_ede03bf05e0681e9558a5b5e22a0cf6a.m3u8
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [U17世界杯]澳大利亚U17 VS 塞内加尔U1720:30[国内线路②]
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [U17世界杯]澳大利亚U17 VS 塞内加尔U1720:30[国内线路③]
 http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fpao%2F%3Fid%3D46734601%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
 #EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [U17世界杯]澳大利亚U17 VS 塞内加尔U1720:30[线路Q1]
 https://hello.ooo0ooo.top/live/4673460.m3u8
 #EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [U17世界杯]澳大利亚U17 VS 塞内加尔U1720:30[线路A1]
 https://www.rtmpcdn.com/live/b93f2f2f-fd1f-4880-a52b-e64772d95b61.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [U17世界杯]澳大利亚U17 VS 塞内加尔U1720:30[原声直播1]
+https://www.rtmpcdn.com/live/bd0a79c7-318e-443b-b876-fbea39ab8302.m3u8
 #EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [U17世界杯]马里U17 VS 多米尼加U1720:30[线路Q1]
 https://hello.ooo0ooo.top/live/4673477.m3u8
 #EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [U17世界杯]马里U17 VS 多米尼加U1720:30[线路A1]
 https://www.rtmpcdn.com/live/7fbacd2b-38d5-4cb4-9566-cd0a1f76afc2.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [U17世界杯]马里U17 VS 多米尼加U1720:30[原声直播1]
+https://www.rtmpcdn.com/live/e423b1f3-fdf2-4ae1-bcf3-1630e26d0d6a.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [U17世界杯]韩国U17 VS 日本U1721:00[国内线路②]
+http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fpao%2F%3Fid%3D46734701%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [U17世界杯]韩国U17 VS 日本U1721:00[线路Q1]
+https://hello.ooo0ooo.top/live/4673470.m3u8
 #EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-02 04:00 [英超第13轮]考文垂 VS 伊普斯维奇
 https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
 #EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-02 08:00 [NBA常规赛]骑士 VS 步行者
