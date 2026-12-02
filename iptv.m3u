@@ -435,393 +435,423 @@ http://iptv.cqshushu.com/gdy.php?id=aksdj&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
 http://iptv.cqshushu.com/gdy.php?id=altbeyhy&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
 #EXTINF:-1 tvg-id="海南儋州台" tvg-name="海南儋州台" tvg-logo="http://iptv.cqshushu.com/tv-logo/%E6%B5%B7%E5%8D%97%E5%84%8B%E5%B7%9E%E5%8F%B0.png" group-title="gdy",海南儋州台
 http://iptv.cqshushu.com/gdy.php?id=hndztv&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
-#EXTINF:-1 tvg-name="娱乐-热舞娱乐VS说球帝小秘 12-02 08:00:00[小秘]" tvg-logo="https://live.qiandongslim.com/advert/admin-images/2026/12/02/2175559b0d6746d08941cfbcdf6ac5b5.png" group-title="比赛中",娱乐-热舞娱乐VS说球帝小秘 12-02 08:00:00[小秘]
-https://fb8c22fb-zbpull3.ams027.com/live/396379080852938991.flv
-#EXTINF:-1 tvg-name="PG电子-电子娱乐VS爱豆专场 12-02 08:00:00[爱豆]" tvg-logo="https://live.qiandongslim.com/advert/admin-images/2026/12/02/b759173b4af44f2f876e2db3b5193909.jpg" group-title="比赛中",PG电子-电子娱乐VS爱豆专场 12-02 08:00:00[爱豆]
-https://fb8c22fb-zbpull3.ams027.com/live/396473653977622539.flv
-#EXTINF:-1 tvg-name="DB真人百家乐直播-真人百家乐VS梦岚专场 12-02 08:00:00[梦岚]" tvg-logo="https://live.qiandongslim.com/advert/admin-images/2026/12/02/eaa7d10dac074b26b423d688588e9bc1.jpg" group-title="比赛中",DB真人百家乐直播-真人百家乐VS梦岚专场 12-02 08:00:00[梦岚]
-https://fb8c22fb-zbpull3.ams027.com/live/396555258502437104.flv
-#EXTINF:-1 tvg-name="世女美预-加拿大女足VS墨西哥女足 12-02 06:00:00[优优]" tvg-logo="https://cdn.sportnanoapi.com/football/team/60793316f1e5ece81cc09131046a162c.png" group-title="比赛中",世女美预-加拿大女足VS墨西哥女足 12-02 06:00:00[优优]
-https://4d8c61fa-zbpull2.xunwn.com/live/338894059150030385.flv
-#EXTINF:-1 tvg-name="世女美预-加拿大女足VS墨西哥女足 12-02 06:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/60793316f1e5ece81cc09131046a162c.png" group-title="比赛中",世女美预-加拿大女足VS墨西哥女足 12-02 06:00:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4673892
-#EXTINF:-1 tvg-name="哥伦甲-布卡拉曼加VS卡利体育会 12-02 07:20:00[甜甜酱]" tvg-logo="https://cdn.sportnanoapi.com/football/team/70c92764e181ce7abe6176c411a93fe3.png" group-title="未开赛",哥伦甲-布卡拉曼加VS卡利体育会 12-02 07:20:00[甜甜酱]
-https://4d8c61fa-zbpull2.xunwn.com/live/338938303775986711.flv
-#EXTINF:-1 tvg-name="哥伦甲-布卡拉曼加VS卡利体育会 12-02 07:20:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/70c92764e181ce7abe6176c411a93fe3.png" group-title="未开赛",哥伦甲-布卡拉曼加VS卡利体育会 12-02 07:20:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4671062
-#EXTINF:-1 tvg-name="NBA-骑士VS步行者 12-02 08:00:00[小鱼]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png" group-title="未开赛",NBA-骑士VS步行者 12-02 08:00:00[小鱼]
-https://4d8c61fa-zbpull2.xunwn.com/live/338979386568813888.flv
-#EXTINF:-1 tvg-name="NBA-骑士VS步行者 12-02 08:00:00[灯爷粤]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png" group-title="未开赛",NBA-骑士VS步行者 12-02 08:00:00[灯爷粤]
-https://4d8c61fa-zbpull2.xunwn.com/live/339028072468101567.flv
-#EXTINF:-1 tvg-name="NBA-骑士VS步行者 12-02 08:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png" group-title="未开赛",NBA-骑士VS步行者 12-02 08:00:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931761
-#EXTINF:-1 tvg-name="NBA-76人VS灰熊 12-02 08:00:00[冠希]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="未开赛",NBA-76人VS灰熊 12-02 08:00:00[冠希]
-https://4d8c61fa-zbpull2.xunwn.com/live/339070331388665661.flv
-#EXTINF:-1 tvg-name="NBA-76人VS灰熊 12-02 08:00:00[小熊]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="未开赛",NBA-76人VS灰熊 12-02 08:00:00[小熊]
-https://4d8c61fa-zbpull2.xunwn.com/live/339108694263509586.flv
-#EXTINF:-1 tvg-name="NBA-76人VS灰熊 12-02 08:00:00[懂哥]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="未开赛",NBA-76人VS灰熊 12-02 08:00:00[懂哥]
-https://4d8c61fa-zbpull2.xunwn.com/live/339146295489681314.flv
-#EXTINF:-1 tvg-name="NBA-76人VS灰熊 12-02 08:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="未开赛",NBA-76人VS灰熊 12-02 08:00:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931762
-#EXTINF:-1 tvg-name="NBA-热火VS老鹰 12-02 08:30:00[阿伦]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png" group-title="未开赛",NBA-热火VS老鹰 12-02 08:30:00[阿伦]
-https://3cf60a13-zbpull3.sdhuahang.net/live/339184890404618329.flv
-#EXTINF:-1 tvg-name="NBA-热火VS老鹰 12-02 08:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png" group-title="未开赛",NBA-热火VS老鹰 12-02 08:30:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931763
-#EXTINF:-1 tvg-name="NBA-公牛VS尼克斯 12-02 09:00:00[老K]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png" group-title="未开赛",NBA-公牛VS尼克斯 12-02 09:00:00[老K]
-https://3cf60a13-zbpull3.sdhuahang.net/live/339228649777854640.flv
-#EXTINF:-1 tvg-name="NBA-公牛VS尼克斯 12-02 09:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png" group-title="未开赛",NBA-公牛VS尼克斯 12-02 09:00:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931764
-#EXTINF:-1 tvg-name="哥伦甲-卡利美洲VS百万富翁 12-02 09:30:00[久久]" tvg-logo="https://cdn.sportnanoapi.com/football/team/ed6ae7fa894cb5bdbccfd605d1d6ad04.png" group-title="未开赛",哥伦甲-卡利美洲VS百万富翁 12-02 09:30:00[久久]
-https://4d8c61fa-zbpull2.xunwn.com/live/339276230358470835.flv
-#EXTINF:-1 tvg-name="哥伦甲-卡利美洲VS百万富翁 12-02 09:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/ed6ae7fa894cb5bdbccfd605d1d6ad04.png" group-title="未开赛",哥伦甲-卡利美洲VS百万富翁 12-02 09:30:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4671063
-#EXTINF:-1 tvg-name="世女美预-美国女足VS牙买加女足 12-02 09:30:00[路飞]" tvg-logo="https://cdn.sportnanoapi.com/football/team/d60ee6fffe2637b68d18c75a417ae132.png" group-title="未开赛",世女美预-美国女足VS牙买加女足 12-02 09:30:00[路飞]
-https://4d8c61fa-zbpull2.xunwn.com/live/339316432411563547.flv
-#EXTINF:-1 tvg-name="世女美预-美国女足VS牙买加女足 12-02 09:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/d60ee6fffe2637b68d18c75a417ae132.png" group-title="未开赛",世女美预-美国女足VS牙买加女足 12-02 09:30:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4673893
-#EXTINF:-1 tvg-name="NBA-火箭VS猛龙 12-02 09:30:00[书童]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/bcfe797437f18526ff4e62177021f638.png" group-title="未开赛",NBA-火箭VS猛龙 12-02 09:30:00[书童]
-https://4d8c61fa-zbpull2.xunwn.com/live/339360227243363540.flv
-#EXTINF:-1 tvg-name="NBA-火箭VS猛龙 12-02 09:30:00[威哥]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/bcfe797437f18526ff4e62177021f638.png" group-title="未开赛",NBA-火箭VS猛龙 12-02 09:30:00[威哥]
-https://4d8c61fa-zbpull2.xunwn.com/live/339398322333843561.flv
-#EXTINF:-1 tvg-name="NBA-火箭VS猛龙 12-02 09:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/bcfe797437f18526ff4e62177021f638.png" group-title="未开赛",NBA-火箭VS猛龙 12-02 09:30:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931765
-#EXTINF:-1 tvg-name="NBA-太阳VS快船 12-02 10:00:00[开哥]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png" group-title="未开赛",NBA-太阳VS快船 12-02 10:00:00[开哥]
-https://3cf60a13-zbpull3.sdhuahang.net/live/339437794872598678.flv
-#EXTINF:-1 tvg-name="NBA-太阳VS快船 12-02 10:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png" group-title="未开赛",NBA-太阳VS快船 12-02 10:00:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931766
-#EXTINF:-1 tvg-name="NBA-勇士VS爵士 12-02 11:00:00[冠希]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png" group-title="未开赛",NBA-勇士VS爵士 12-02 11:00:00[冠希]
-https://4d8c61fa-zbpull2.xunwn.com/live/339517639195580807.flv
-#EXTINF:-1 tvg-name="NBA-勇士VS爵士 12-02 11:00:00[清枫]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png" group-title="未开赛",NBA-勇士VS爵士 12-02 11:00:00[清枫]
-https://4d8c61fa-zbpull2.xunwn.com/live/339556391722997372.flv
-#EXTINF:-1 tvg-name="NBA-勇士VS爵士 12-02 11:00:00[小鱼]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png" group-title="未开赛",NBA-勇士VS爵士 12-02 11:00:00[小鱼]
-https://4d8c61fa-zbpull2.xunwn.com/live/339594530746748601.flv
-#EXTINF:-1 tvg-name="NBA-勇士VS爵士 12-02 11:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png" group-title="未开赛",NBA-勇士VS爵士 12-02 11:00:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931768
-#EXTINF:-1 tvg-name="NBA-开拓者VS森林狼 12-02 12:00:00[老默]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4512175b1415f69816e816160093bcc0.png" group-title="未开赛",NBA-开拓者VS森林狼 12-02 12:00:00[老默]
-https://4d8c61fa-zbpull2.xunwn.com/live/339635657301883446.flv
-#EXTINF:-1 tvg-name="NBA-开拓者VS森林狼 12-02 12:00:00[老K]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4512175b1415f69816e816160093bcc0.png" group-title="未开赛",NBA-开拓者VS森林狼 12-02 12:00:00[老K]
-https://4d8c61fa-zbpull2.xunwn.com/live/339678420727031609.flv
-#EXTINF:-1 tvg-name="NBA-开拓者VS森林狼 12-02 12:00:00[红豆]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4512175b1415f69816e816160093bcc0.png" group-title="未开赛",NBA-开拓者VS森林狼 12-02 12:00:00[红豆]
-https://4d8c61fa-zbpull2.xunwn.com/live/339719838300407299.flv
-#EXTINF:-1 tvg-name="NBA-开拓者VS森林狼 12-02 12:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4512175b1415f69816e816160093bcc0.png" group-title="未开赛",NBA-开拓者VS森林狼 12-02 12:00:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931767
-#EXTINF:-1 tvg-name="NBL-阿德莱德36人VS东南墨尔本凤凰 12-02 16:30:00[懂哥]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/af9d0a8374fb9658485eadbe1e224f4c.png" group-title="未开赛",NBL-阿德莱德36人VS东南墨尔本凤凰 12-02 16:30:00[懂哥]
-https://4d8c61fa-zbpull2.xunwn.com/live/339759832793030895.flv
-#EXTINF:-1 tvg-name="NBL-阿德莱德36人VS东南墨尔本凤凰 12-02 16:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/af9d0a8374fb9658485eadbe1e224f4c.png" group-title="未开赛",NBL-阿德莱德36人VS东南墨尔本凤凰 12-02 16:30:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3925947
-#EXTINF:-1 tvg-name="国际友谊-澳大利亚女足VS哥伦比亚女足 12-02 16:35:00[66]" tvg-logo="https://cdn.sportnanoapi.com/football/team/1321008697de305bc0135838af8d2670.png" group-title="未开赛",国际友谊-澳大利亚女足VS哥伦比亚女足 12-02 16:35:00[66]
-https://4d8c61fa-zbpull2.xunwn.com/live/339807849895123409.flv
-#EXTINF:-1 tvg-name="国际友谊-澳大利亚女足VS哥伦比亚女足 12-02 16:35:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/1321008697de305bc0135838af8d2670.png" group-title="未开赛",国际友谊-澳大利亚女足VS哥伦比亚女足 12-02 16:35:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4673324
-#EXTINF:-1 tvg-name="亚冠二级-FC首尔VS墨尔本胜利 12-02 18:00:00[亨利]" tvg-logo="https://cdn.sportnanoapi.com/football/team/ad010af729c420626d1865ad744168d3.png" group-title="未开赛",亚冠二级-FC首尔VS墨尔本胜利 12-02 18:00:00[亨利]
-https://4d8c61fa-zbpull2.xunwn.com/live/339848649328985415.flv
-#EXTINF:-1 tvg-name="亚冠二级-FC首尔VS墨尔本胜利 12-02 18:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/ad010af729c420626d1865ad744168d3.png" group-title="未开赛",亚冠二级-FC首尔VS墨尔本胜利 12-02 18:00:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4621349
-#EXTINF:-1 tvg-name="亚冠二级-越电信体工VS万隆 12-02 18:00:00[汤米]" tvg-logo="https://cdn.sportnanoapi.com/football/team/840e2d7165cf2a34ec6c65a1fd9b58a9.png" group-title="未开赛",亚冠二级-越电信体工VS万隆 12-02 18:00:00[汤米]
-https://4d8c61fa-zbpull2.xunwn.com/live/339889597214099832.flv
-#EXTINF:-1 tvg-name="亚冠二级-越电信体工VS万隆 12-02 18:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/840e2d7165cf2a34ec6c65a1fd9b58a9.png" group-title="未开赛",亚冠二级-越电信体工VS万隆 12-02 18:00:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4621357
-#EXTINF:-1 tvg-name="亚精英赛-全北现代VS大阪钢巴 12-02 18:00:00[老麦]" tvg-logo="https://cdn.sportnanoapi.com/football/team/ee2117f952745163fecfa4b74a6a2bea.png" group-title="未开赛",亚精英赛-全北现代VS大阪钢巴 12-02 18:00:00[老麦]
-https://4d8c61fa-zbpull2.xunwn.com/live/351126117806095760.flv
-#EXTINF:-1 tvg-name="亚精英赛-全北现代VS大阪钢巴 12-02 18:00:00[肥沙粤]" tvg-logo="https://cdn.sportnanoapi.com/football/team/ee2117f952745163fecfa4b74a6a2bea.png" group-title="未开赛",亚精英赛-全北现代VS大阪钢巴 12-02 18:00:00[肥沙粤]
-https://4d8c61fa-zbpull2.xunwn.com/live/351186345490923754.flv
-#EXTINF:-1 tvg-name="亚精英赛-全北现代VS大阪钢巴 12-02 18:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/ee2117f952745163fecfa4b74a6a2bea.png" group-title="未开赛",亚精英赛-全北现代VS大阪钢巴 12-02 18:00:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4621504
-#EXTINF:-1 tvg-name="土杯-卡赫拉曼马拉什VS埃尔祖鲁姆体育 12-02 18:00:00[凯莉]" tvg-logo="https://cdn.sportnanoapi.com/football/team/5ad1c5ff4b89e4e4aa3013ab0e1b8e5f.png" group-title="未开赛",土杯-卡赫拉曼马拉什VS埃尔祖鲁姆体育 12-02 18:00:00[凯莉]
-https://4d8c61fa-zbpull2.xunwn.com/live/351229066006561389.flv
-#EXTINF:-1 tvg-name="土杯-卡赫拉曼马拉什VS埃尔祖鲁姆体育 12-02 18:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/5ad1c5ff4b89e4e4aa3013ab0e1b8e5f.png" group-title="未开赛",土杯-卡赫拉曼马拉什VS埃尔祖鲁姆体育 12-02 18:00:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4667106
-#EXTINF:-1 tvg-name="韩K2联-大邱FCVS华城FC 12-02 18:00:00[浩南]" tvg-logo="https://cdn.sportnanoapi.com/football/team/6a0f09e169d0b7f674bd393e530a21f2.png" group-title="未开赛",韩K2联-大邱FCVS华城FC 12-02 18:00:00[浩南]
-https://4d8c61fa-zbpull2.xunwn.com/live/351302353875526942.flv
-#EXTINF:-1 tvg-name="韩K2联-大邱FCVS华城FC 12-02 18:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/6a0f09e169d0b7f674bd393e530a21f2.png" group-title="未开赛",韩K2联-大邱FCVS华城FC 12-02 18:00:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4674383
-#EXTINF:-1 tvg-name="韩K2联-首尔衣恋VS釜山偶像 12-02 18:00:00[一鸣]" tvg-logo="https://cdn.sportnanoapi.com/football/team/b25d37216425034b6695ec3c3119d07d.png" group-title="未开赛",韩K2联-首尔衣恋VS釜山偶像 12-02 18:00:00[一鸣]
-https://4d8c61fa-zbpull2.xunwn.com/live/351344158821641913.flv
-#EXTINF:-1 tvg-name="韩K2联-首尔衣恋VS釜山偶像 12-02 18:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/b25d37216425034b6695ec3c3119d07d.png" group-title="未开赛",韩K2联-首尔衣恋VS釜山偶像 12-02 18:00:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4674384
-#EXTINF:-1 tvg-name="韩女甲-富川KEB女篮VSBNK釜山萨姆女篮 12-02 18:00:00[威哥]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ec7668c871d5b6749b1e2632dce5d1d5.png" group-title="未开赛",韩女甲-富川KEB女篮VSBNK釜山萨姆女篮 12-02 18:00:00[威哥]
-https://4d8c61fa-zbpull2.xunwn.com/live/351387687681993896.flv
-#EXTINF:-1 tvg-name="韩女甲-富川KEB女篮VSBNK釜山萨姆女篮 12-02 18:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ec7668c871d5b6749b1e2632dce5d1d5.png" group-title="未开赛",韩女甲-富川KEB女篮VSBNK釜山萨姆女篮 12-02 18:00:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3946114
-#EXTINF:-1 tvg-name="菲MPBL-奎松胡斯克尔VS阿布拉韦弗斯 12-02 18:30:00[开哥]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/c8fe98b168638e96e5567931d3ed64d5.png" group-title="未开赛",菲MPBL-奎松胡斯克尔VS阿布拉韦弗斯 12-02 18:30:00[开哥]
-https://4d8c61fa-zbpull2.xunwn.com/live/351428861174758754.flv
-#EXTINF:-1 tvg-name="乌兹超-马沙尔VS费尔干纳石油工人 12-02 19:00:00[优优]" tvg-logo="https://cdn.sportnanoapi.com/football/team/566fc8eae03f834a8221bedabf677c5d.png" group-title="未开赛",乌兹超-马沙尔VS费尔干纳石油工人 12-02 19:00:00[优优]
-https://4d8c61fa-zbpull2.xunwn.com/live/351470727999075824.flv
-#EXTINF:-1 tvg-name="乌兹超-马沙尔VS费尔干纳石油工人 12-02 19:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/566fc8eae03f834a8221bedabf677c5d.png" group-title="未开赛",乌兹超-马沙尔VS费尔干纳石油工人 12-02 19:00:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4488215
-#EXTINF:-1 tvg-name="中台职大联盟-新北国王VS台北台新火星 12-02 19:00:00[甜甜酱]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8f7d23dd938fc64b4a4df43c94bbf3ff.png" group-title="未开赛",中台职大联盟-新北国王VS台北台新火星 12-02 19:00:00[甜甜酱]
-https://4d8c61fa-zbpull2.xunwn.com/live/351610765541555710.flv
-#EXTINF:-1 tvg-name="中台职大联盟-新北国王VS台北台新火星 12-02 19:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8f7d23dd938fc64b4a4df43c94bbf3ff.png" group-title="未开赛",中台职大联盟-新北国王VS台北台新火星 12-02 19:00:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3940355
-#EXTINF:-1 tvg-name="中台P联-桃园领航猿VS富邦勇士 12-02 19:00:00[灯爷]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/72071509f46ca594ce3da851a6c175a9.png" group-title="未开赛",中台P联-桃园领航猿VS富邦勇士 12-02 19:00:00[灯爷]
-https://4d8c61fa-zbpull2.xunwn.com/live/351565948828299300.flv
-#EXTINF:-1 tvg-name="中台P联-桃园领航猿VS富邦勇士 12-02 19:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/72071509f46ca594ce3da851a6c175a9.png" group-title="未开赛",中台P联-桃园领航猿VS富邦勇士 12-02 19:00:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3962312
-#EXTINF:-1 tvg-name="WCBA-河南豫光金铅女篮VS合肥文旅女篮 12-02 19:30:00[阿伦]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1fc01a1c1284848305881929497c06cb.png" group-title="未开赛",WCBA-河南豫光金铅女篮VS合肥文旅女篮 12-02 19:30:00[阿伦]
-https://4d8c61fa-zbpull2.xunwn.com/live/351651775724556795.flv
-#EXTINF:-1 tvg-name="WCBA-河南豫光金铅女篮VS合肥文旅女篮 12-02 19:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1fc01a1c1284848305881929497c06cb.png" group-title="未开赛",WCBA-河南豫光金铅女篮VS合肥文旅女篮 12-02 19:30:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3958921
-#EXTINF:-1 tvg-name="WCBA-大连文体旅女篮VS四川远达美乐女篮 12-02 19:30:00[小熊]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/nfc76640e91459ce3f67f87a8f8dbf622.png" group-title="未开赛",WCBA-大连文体旅女篮VS四川远达美乐女篮 12-02 19:30:00[小熊]
-https://4d8c61fa-zbpull2.xunwn.com/live/351696930982584965.flv
-#EXTINF:-1 tvg-name="WCBA-大连文体旅女篮VS四川远达美乐女篮 12-02 19:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/nfc76640e91459ce3f67f87a8f8dbf622.png" group-title="未开赛",WCBA-大连文体旅女篮VS四川远达美乐女篮 12-02 19:30:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3958922
-#EXTINF:-1 tvg-name="WCBA-石家庄英励女篮VS东莞新彤盛女篮 12-02 19:30:00[红豆]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/90f31c91c132ca2873b6e574dd0f1d79.png" group-title="未开赛",WCBA-石家庄英励女篮VS东莞新彤盛女篮 12-02 19:30:00[红豆]
-https://4d8c61fa-zbpull2.xunwn.com/live/351740115744867939.flv
-#EXTINF:-1 tvg-name="WCBA-石家庄英励女篮VS东莞新彤盛女篮 12-02 19:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/90f31c91c132ca2873b6e574dd0f1d79.png" group-title="未开赛",WCBA-石家庄英励女篮VS东莞新彤盛女篮 12-02 19:30:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3958923
-#EXTINF:-1 tvg-name="中NBL-长沙勇胜VS湖北文旅 12-02 19:30:00[久久]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/cfaf0a09167483fde945fa0a5a02be52.png" group-title="未开赛",中NBL-长沙勇胜VS湖北文旅 12-02 19:30:00[久久]
-https://4d8c61fa-zbpull2.xunwn.com/live/351781822390283968.flv
-#EXTINF:-1 tvg-name="中NBL-长沙勇胜VS湖北文旅 12-02 19:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/cfaf0a09167483fde945fa0a5a02be52.png" group-title="未开赛",中NBL-长沙勇胜VS湖北文旅 12-02 19:30:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3960570
-#EXTINF:-1 tvg-name="中NBL-合肥狂风VS焦作文旅 12-02 19:30:00[清枫]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/7414cf3518e0d92239294d83fcd4fa4b.png" group-title="未开赛",中NBL-合肥狂风VS焦作文旅 12-02 19:30:00[清枫]
-https://4d8c61fa-zbpull2.xunwn.com/live/351826771629216551.flv
-#EXTINF:-1 tvg-name="中NBL-合肥狂风VS焦作文旅 12-02 19:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/7414cf3518e0d92239294d83fcd4fa4b.png" group-title="未开赛",中NBL-合肥狂风VS焦作文旅 12-02 19:30:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3960571
-#EXTINF:-1 tvg-name="中NBL-贵州猛龙VS上海玄鸟 12-02 19:30:00[书童]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/62ed9d90c3d030310c6316a001f302dd.png" group-title="未开赛",中NBL-贵州猛龙VS上海玄鸟 12-02 19:30:00[书童]
-https://4d8c61fa-zbpull2.xunwn.com/live/351869756379117743.flv
-#EXTINF:-1 tvg-name="中NBL-贵州猛龙VS上海玄鸟 12-02 19:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/62ed9d90c3d030310c6316a001f302dd.png" group-title="未开赛",中NBL-贵州猛龙VS上海玄鸟 12-02 19:30:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3960573
-#EXTINF:-1 tvg-name="中NBL-烟台白燕VS张家口体文旅 12-02 19:30:00[懂哥]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4ab5b8396cc4df3adae119a1d2091e03.png" group-title="未开赛",中NBL-烟台白燕VS张家口体文旅 12-02 19:30:00[懂哥]
-https://4d8c61fa-zbpull2.xunwn.com/live/351909278748522711.flv
-#EXTINF:-1 tvg-name="中NBL-烟台白燕VS张家口体文旅 12-02 19:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4ab5b8396cc4df3adae119a1d2091e03.png" group-title="未开赛",中NBL-烟台白燕VS张家口体文旅 12-02 19:30:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3960574
-#EXTINF:-1 tvg-name="WCBA-新疆天山女篮VS山西竹叶青酒女篮 12-02 20:00:00[老默]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f7f59b30d166277fab63075d539a5c93.png" group-title="未开赛",WCBA-新疆天山女篮VS山西竹叶青酒女篮 12-02 20:00:00[老默]
-https://4d8c61fa-zbpull2.xunwn.com/live/351954797917494550.flv
-#EXTINF:-1 tvg-name="WCBA-新疆天山女篮VS山西竹叶青酒女篮 12-02 20:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f7f59b30d166277fab63075d539a5c93.png" group-title="未开赛",WCBA-新疆天山女篮VS山西竹叶青酒女篮 12-02 20:00:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3958924
-#EXTINF:-1 tvg-name="中NBL-杭州经纬VS盐南苏科雄狮 12-02 20:00:00[小鱼]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/d9ae0057d66c94457495af8401ad2f97.png" group-title="未开赛",中NBL-杭州经纬VS盐南苏科雄狮 12-02 20:00:00[小鱼]
-https://4d8c61fa-zbpull2.xunwn.com/live/351998040942736871.flv
-#EXTINF:-1 tvg-name="中NBL-杭州经纬VS盐南苏科雄狮 12-02 20:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/d9ae0057d66c94457495af8401ad2f97.png" group-title="未开赛",中NBL-杭州经纬VS盐南苏科雄狮 12-02 20:00:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3960572
-#EXTINF:-1 tvg-name="亚精英赛-泰港VS鹿岛鹿角 12-02 20:15:00[冠希]" tvg-logo="https://cdn.sportnanoapi.com/football/team/fb00f7ae0bf4530e86baf7bec110f69f.png" group-title="未开赛",亚精英赛-泰港VS鹿岛鹿角 12-02 20:15:00[冠希]
-https://4d8c61fa-zbpull2.xunwn.com/live/352043865541922730.flv
-#EXTINF:-1 tvg-name="亚精英赛-泰港VS鹿岛鹿角 12-02 20:15:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/fb00f7ae0bf4530e86baf7bec110f69f.png" group-title="未开赛",亚精英赛-泰港VS鹿岛鹿角 12-02 20:15:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4621515
-#EXTINF:-1 tvg-name="葡U23-莱里亚U23VS费尔格拉斯U23 12-02 22:00:00[亨利]" tvg-logo="https://cdn.sportnanoapi.com/football/team/0dcf33de2f32bb2d72fe50250c612c31.png" group-title="未开赛",葡U23-莱里亚U23VS费尔格拉斯U23 12-02 22:00:00[亨利]
-https://4d8c61fa-zbpull2.xunwn.com/live/352086980864813931.flv
-#EXTINF:-1 tvg-name="葡U23-莱里亚U23VS费尔格拉斯U23 12-02 22:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/0dcf33de2f32bb2d72fe50250c612c31.png" group-title="未开赛",葡U23-莱里亚U23VS费尔格拉斯U23 12-02 22:00:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4609726
-#EXTINF:-1 tvg-name="VTB联赛-彼尔姆帕尔马VS叶尼塞 12-02 22:00:00[凯莉]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/533432ee543001e8958c1db83da75800.png" group-title="未开赛",VTB联赛-彼尔姆帕尔马VS叶尼塞 12-02 22:00:00[凯莉]
-https://4d8c61fa-zbpull2.xunwn.com/live/352138440603396738.flv
-#EXTINF:-1 tvg-name="VTB联赛-彼尔姆帕尔马VS叶尼塞 12-02 22:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/533432ee543001e8958c1db83da75800.png" group-title="未开赛",VTB联赛-彼尔姆帕尔马VS叶尼塞 12-02 22:00:00[动画]
-https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3936453
-#EXTINF:-1 tvg-name="葡U23-埃什特雷拉U23VS阿维河U23 12-02 23:00:00[路飞]" tvg-logo="https://cdn.sportnanoapi.com/football/team/09645e4b4538fcbe06e5a64ecfd40fd5.png" group-title="未开赛",葡U23-埃什特雷拉U23VS阿维河U23 12-02 23:00:00[路飞]
-https://4d8c61fa-zbpull2.xunwn.com/live/352186636285523526.flv
-#EXTINF:-1 tvg-name="葡U23-埃什特雷拉U23VS阿维河U23 12-02 23:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/09645e4b4538fcbe06e5a64ecfd40fd5.png" group-title="未开赛",葡U23-埃什特雷拉U23VS阿维河U23 12-02 23:00:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4609541
-#EXTINF:-1 tvg-name="埃及联杯-艾尔格纳VS恩比 12-02 23:00:00[浩南]" tvg-logo="https://cdn.sportnanoapi.com/football/team/35e665fa4086e183fda582249d625c2b.png" group-title="未开赛",埃及联杯-艾尔格纳VS恩比 12-02 23:00:00[浩南]
-https://4d8c61fa-zbpull2.xunwn.com/live/352231666685218630.flv
-#EXTINF:-1 tvg-name="埃及联杯-艾尔格纳VS恩比 12-02 23:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/35e665fa4086e183fda582249d625c2b.png" group-title="未开赛",埃及联杯-艾尔格纳VS恩比 12-02 23:00:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4649168
-#EXTINF:-1 tvg-name="埃及联杯-克娄巴特拉陶瓷VS马哈拉 12-02 23:00:00[老麦]" tvg-logo="https://cdn.sportnanoapi.com/football/team/8dee40fb1b26ee38a0d8e8a8333f89a8.png" group-title="未开赛",埃及联杯-克娄巴特拉陶瓷VS马哈拉 12-02 23:00:00[老麦]
-https://4d8c61fa-zbpull2.xunwn.com/live/352277274638743619.flv
-#EXTINF:-1 tvg-name="埃及联杯-克娄巴特拉陶瓷VS马哈拉 12-02 23:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/8dee40fb1b26ee38a0d8e8a8333f89a8.png" group-title="未开赛",埃及联杯-克娄巴特拉陶瓷VS马哈拉 12-02 23:00:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4649179
-#EXTINF:-1 tvg-name="土杯-科贾埃利体育VS塞里克 12-02 23:00:00[肥沙]" tvg-logo="https://cdn.sportnanoapi.com/football/team/cc07308e2f4326c6929fd8cece5668d1.png" group-title="未开赛",土杯-科贾埃利体育VS塞里克 12-02 23:00:00[肥沙]
-https://4d8c61fa-zbpull2.xunwn.com/live/352322436339634544.flv
-#EXTINF:-1 tvg-name="土杯-科贾埃利体育VS塞里克 12-02 23:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/cc07308e2f4326c6929fd8cece5668d1.png" group-title="未开赛",土杯-科贾埃利体育VS塞里克 12-02 23:00:00[动画]
-https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4667121
+#EXTINF:-1 tvg-name="娱乐-热舞娱乐VS说球帝奶酥 12-03 08:00:00[奶酥]" tvg-logo="https://live.qiandongslim.com/advert/admin-images/2026/12/03/fc5d4e2a1e384db7a3234e010799dbc7.png" group-title="比赛中",娱乐-热舞娱乐VS说球帝奶酥 12-03 08:00:00[奶酥]
+https://fb8c22fb-zbpull3.ams027.com/live/480843452700401201.flv
+#EXTINF:-1 tvg-name="PG电子-电子娱乐VS爱豆专场 12-03 08:00:00[爱豆]" tvg-logo="https://live.qiandongslim.com/advert/admin-images/2026/12/03/e5a62c5c933f42ed95136c8aacaba176.jpg" group-title="比赛中",PG电子-电子娱乐VS爱豆专场 12-03 08:00:00[爱豆]
+https://fb8c22fb-zbpull3.ams027.com/live/480909639182354335.flv
+#EXTINF:-1 tvg-name="DB真人百家乐直播-真人百家乐VS梦岚专场 12-03 08:00:00[梦岚]" tvg-logo="https://live.qiandongslim.com/advert/admin-images/2026/12/03/ca2f08a7e0e04d8fa45ed217ddad19fc.jpg" group-title="比赛中",DB真人百家乐直播-真人百家乐VS梦岚专场 12-03 08:00:00[梦岚]
+https://fb8c22fb-zbpull3.ams027.com/live/481013741256150470.flv
+#EXTINF:-1 tvg-name="国王杯-瑞欧马加达宏达VS马略卡 12-03 04:00:00[洋哥]" tvg-logo="https://cdn.sportnanoapi.com/football/team/98d4aee27f0e1cbb21f11a3dee3a6c2d.png" group-title="比赛中",国王杯-瑞欧马加达宏达VS马略卡 12-03 04:00:00[洋哥]
+https://4d8c61fa-zbpull2.xunwn.com/live/430457826421947429.flv
+#EXTINF:-1 tvg-name="国王杯-瑞欧马加达宏达VS马略卡 12-03 04:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/98d4aee27f0e1cbb21f11a3dee3a6c2d.png" group-title="比赛中",国王杯-瑞欧马加达宏达VS马略卡 12-03 04:00:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4673364
+#EXTINF:-1 tvg-name="英超-阿斯顿维拉VS埃弗顿 12-03 04:15:00[七天]" tvg-logo="https://cdn.sportnanoapi.com/football/team/a3c32d6a906083118cac2cb796edaab3.png" group-title="比赛中",英超-阿斯顿维拉VS埃弗顿 12-03 04:15:00[七天]
+https://4d8c61fa-zbpull2.xunwn.com/live/430781928380151191.flv
+#EXTINF:-1 tvg-name="英超-阿斯顿维拉VS埃弗顿 12-03 04:15:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/a3c32d6a906083118cac2cb796edaab3.png" group-title="比赛中",英超-阿斯顿维拉VS埃弗顿 12-03 04:15:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4558552
+#EXTINF:-1 tvg-name="西甲-巴萨VS马竞 12-03 04:30:00[凯文]" tvg-logo="https://cdn.sportnanoapi.com/football/team/f378eb1ea04e53999b89051aa3244de6.png" group-title="比赛中",西甲-巴萨VS马竞 12-03 04:30:00[凯文]
+https://4d8c61fa-zbpull2.xunwn.com/live/431100943193213634.flv
+#EXTINF:-1 tvg-name="西甲-巴萨VS马竞 12-03 04:30:00[肥沙粤]" tvg-logo="https://cdn.sportnanoapi.com/football/team/f378eb1ea04e53999b89051aa3244de6.png" group-title="比赛中",西甲-巴萨VS马竞 12-03 04:30:00[肥沙粤]
+https://4d8c61fa-zbpull2.xunwn.com/live/431146722052755521.flv
+#EXTINF:-1 tvg-name="西甲-巴萨VS马竞 12-03 04:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/f378eb1ea04e53999b89051aa3244de6.png" group-title="比赛中",西甲-巴萨VS马竞 12-03 04:30:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4565599
+#EXTINF:-1 tvg-name="阿根廷杯-博卡青年VS普拉滕斯 12-03 07:00:00[久久]" tvg-logo="https://cdn.sportnanoapi.com/football/team/dadc7fc58b2f470a8986ee1bee0cccbe.png" group-title="未开赛",阿根廷杯-博卡青年VS普拉滕斯 12-03 07:00:00[久久]
+https://4d8c61fa-zbpull2.xunwn.com/live/431201074491127204.flv
+#EXTINF:-1 tvg-name="阿根廷杯-博卡青年VS普拉滕斯 12-03 07:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/dadc7fc58b2f470a8986ee1bee0cccbe.png" group-title="未开赛",阿根廷杯-博卡青年VS普拉滕斯 12-03 07:00:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4669992
+#EXTINF:-1 tvg-name="哥伦甲-云斯卡尔达斯VS麦德林独立 12-03 07:20:00[66]" tvg-logo="https://cdn.sportnanoapi.com/football/team/b060f70150fe2b52fba8aa026a930c4e.png" group-title="未开赛",哥伦甲-云斯卡尔达斯VS麦德林独立 12-03 07:20:00[66]
+https://4d8c61fa-zbpull2.xunwn.com/live/431257233672622542.flv
+#EXTINF:-1 tvg-name="哥伦甲-云斯卡尔达斯VS麦德林独立 12-03 07:20:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/b060f70150fe2b52fba8aa026a930c4e.png" group-title="未开赛",哥伦甲-云斯卡尔达斯VS麦德林独立 12-03 07:20:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4671064
+#EXTINF:-1 tvg-name="美职联-新英格兰革命VS费城联合 12-03 08:00:00[路飞]" tvg-logo="https://cdn.sportnanoapi.com/football/team/f1b7c49790e05778f194ed436515b240.png" group-title="未开赛",美职联-新英格兰革命VS费城联合 12-03 08:00:00[路飞]
+https://4d8c61fa-zbpull2.xunwn.com/live/431490792709913257.flv
+#EXTINF:-1 tvg-name="美职联-新英格兰革命VS费城联合 12-03 08:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/f1b7c49790e05778f194ed436515b240.png" group-title="未开赛",美职联-新英格兰革命VS费城联合 12-03 08:00:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4673875
+#EXTINF:-1 tvg-name="NBA-活塞VS灰熊 12-03 08:00:00[小鱼]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/3f82122a48e98eaccc5e71307eba801a.png" group-title="未开赛",NBA-活塞VS灰熊 12-03 08:00:00[小鱼]
+https://3cf60a13-zbpull3.sdhuahang.net/live/431585663626204263.flv
+#EXTINF:-1 tvg-name="NBA-活塞VS灰熊 12-03 08:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/3f82122a48e98eaccc5e71307eba801a.png" group-title="未开赛",NBA-活塞VS灰熊 12-03 08:00:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931769
+#EXTINF:-1 tvg-name="NBA-76人VS掘金 12-03 08:00:00[冠希]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="未开赛",NBA-76人VS掘金 12-03 08:00:00[冠希]
+https://4d8c61fa-zbpull2.xunwn.com/live/431642118871040761.flv
+#EXTINF:-1 tvg-name="NBA-76人VS掘金 12-03 08:00:00[老K]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="未开赛",NBA-76人VS掘金 12-03 08:00:00[老K]
+https://4d8c61fa-zbpull2.xunwn.com/live/431694864783859742.flv
+#EXTINF:-1 tvg-name="NBA-76人VS掘金 12-03 08:00:00[红豆]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="未开赛",NBA-76人VS掘金 12-03 08:00:00[红豆]
+https://4d8c61fa-zbpull2.xunwn.com/live/431744416690962558.flv
+#EXTINF:-1 tvg-name="NBA-76人VS掘金 12-03 08:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="未开赛",NBA-76人VS掘金 12-03 08:00:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931770
+#EXTINF:-1 tvg-name="巴西甲-巴伊亚VS米内罗竞技 12-03 08:30:00[亨利]" tvg-logo="https://cdn.sportnanoapi.com/football/team/20456802ad5f8243dc282c4650c414e1.png" group-title="未开赛",巴西甲-巴伊亚VS米内罗竞技 12-03 08:30:00[亨利]
+https://4d8c61fa-zbpull2.xunwn.com/live/432142613672159768.flv
+#EXTINF:-1 tvg-name="巴西甲-巴伊亚VS米内罗竞技 12-03 08:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/20456802ad5f8243dc282c4650c414e1.png" group-title="未开赛",巴西甲-巴伊亚VS米内罗竞技 12-03 08:30:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4465903
+#EXTINF:-1 tvg-name="巴西甲-弗拉门戈VS沙佩科恩斯 12-03 08:30:00[甜甜酱]" tvg-logo="https://cdn.sportnanoapi.com/football/team/f19b2f9fa5b0c72acc262bc4f0d2cd77.png" group-title="未开赛",巴西甲-弗拉门戈VS沙佩科恩斯 12-03 08:30:00[甜甜酱]
+https://4d8c61fa-zbpull2.xunwn.com/live/432473810769230224.flv
+#EXTINF:-1 tvg-name="巴西甲-弗拉门戈VS沙佩科恩斯 12-03 08:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/f19b2f9fa5b0c72acc262bc4f0d2cd77.png" group-title="未开赛",巴西甲-弗拉门戈VS沙佩科恩斯 12-03 08:30:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4465912
+#EXTINF:-1 tvg-name="巴西甲-桑托斯VS博塔弗戈 12-03 08:30:00[优优]" tvg-logo="https://cdn.sportnanoapi.com/football/team/0840bace9b911b3f0dbadb710ea20316.png" group-title="未开赛",巴西甲-桑托斯VS博塔弗戈 12-03 08:30:00[优优]
+https://4d8c61fa-zbpull2.xunwn.com/live/432523714586119983.flv
+#EXTINF:-1 tvg-name="巴西甲-桑托斯VS博塔弗戈 12-03 08:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/0840bace9b911b3f0dbadb710ea20316.png" group-title="未开赛",巴西甲-桑托斯VS博塔弗戈 12-03 08:30:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4465938
+#EXTINF:-1 tvg-name="NBA-凯尔特人VS黄蜂 12-03 08:30:00[书童]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png" group-title="未开赛",NBA-凯尔特人VS黄蜂 12-03 08:30:00[书童]
+https://3cf60a13-zbpull3.sdhuahang.net/live/431783317635786562.flv
+#EXTINF:-1 tvg-name="NBA-凯尔特人VS黄蜂 12-03 08:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png" group-title="未开赛",NBA-凯尔特人VS黄蜂 12-03 08:30:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931771
+#EXTINF:-1 tvg-name="NBA-独行侠VS魔术 12-03 09:00:00[开哥]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png" group-title="未开赛",NBA-独行侠VS魔术 12-03 09:00:00[开哥]
+https://3cf60a13-zbpull3.sdhuahang.net/live/432763601201557469.flv
+#EXTINF:-1 tvg-name="NBA-独行侠VS魔术 12-03 09:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png" group-title="未开赛",NBA-独行侠VS魔术 12-03 09:00:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931772
+#EXTINF:-1 tvg-name="NBA-雄鹿VS尼克斯 12-03 09:00:00[阿伦]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/172138a954c51bb257ac1ebaa52f01a1.png" group-title="未开赛",NBA-雄鹿VS尼克斯 12-03 09:00:00[阿伦]
+https://3cf60a13-zbpull3.sdhuahang.net/live/433295133247816130.flv
+#EXTINF:-1 tvg-name="NBA-雄鹿VS尼克斯 12-03 09:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/172138a954c51bb257ac1ebaa52f01a1.png" group-title="未开赛",NBA-雄鹿VS尼克斯 12-03 09:00:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931773
+#EXTINF:-1 tvg-name="NBA-鹈鹕VS湖人 12-03 09:00:00[老默]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png" group-title="未开赛",NBA-鹈鹕VS湖人 12-03 09:00:00[老默]
+https://4d8c61fa-zbpull2.xunwn.com/live/433106072139476513.flv
+#EXTINF:-1 tvg-name="NBA-鹈鹕VS湖人 12-03 09:00:00[小熊]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png" group-title="未开赛",NBA-鹈鹕VS湖人 12-03 09:00:00[小熊]
+https://4d8c61fa-zbpull2.xunwn.com/live/433246790380762829.flv
+#EXTINF:-1 tvg-name="NBA-鹈鹕VS湖人 12-03 09:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png" group-title="未开赛",NBA-鹈鹕VS湖人 12-03 09:00:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931774
+#EXTINF:-1 tvg-name="NBA-雷霆VS篮网 12-03 09:00:00[清枫]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/319e03be75fee4098a83b1d0e01940b7.png" group-title="未开赛",NBA-雷霆VS篮网 12-03 09:00:00[清枫]
+https://3cf60a13-zbpull3.sdhuahang.net/live/432964318032639465.flv
+#EXTINF:-1 tvg-name="NBA-雷霆VS篮网 12-03 09:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/319e03be75fee4098a83b1d0e01940b7.png" group-title="未开赛",NBA-雷霆VS篮网 12-03 09:00:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931775
+#EXTINF:-1 tvg-name="NBA-老鹰VS步行者 12-03 09:00:00[灯爷]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png" group-title="未开赛",NBA-老鹰VS步行者 12-03 09:00:00[灯爷]
+https://3cf60a13-zbpull3.sdhuahang.net/live/432869001084563213.flv
+#EXTINF:-1 tvg-name="NBA-老鹰VS步行者 12-03 09:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png" group-title="未开赛",NBA-老鹰VS步行者 12-03 09:00:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931778
+#EXTINF:-1 tvg-name="NBA-马刺VS猛龙 12-03 09:00:00[懂哥]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5305d1a7b721b5bef418041eff53ba82.png" group-title="未开赛",NBA-马刺VS猛龙 12-03 09:00:00[懂哥]
+https://3cf60a13-zbpull3.sdhuahang.net/live/432649992042597344.flv
+#EXTINF:-1 tvg-name="NBA-马刺VS猛龙 12-03 09:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5305d1a7b721b5bef418041eff53ba82.png" group-title="未开赛",NBA-马刺VS猛龙 12-03 09:00:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931781
+#EXTINF:-1 tvg-name="哥伦甲-国民竞技VS圣塔菲 12-03 09:30:00[66]" tvg-logo="https://cdn.sportnanoapi.com/football/team/4ee24366d09a9239bb2c4207a5008111.png" group-title="未开赛",哥伦甲-国民竞技VS圣塔菲 12-03 09:30:00[66]
+https://4d8c61fa-zbpull2.xunwn.com/live/433381413958082304.flv
+#EXTINF:-1 tvg-name="哥伦甲-国民竞技VS圣塔菲 12-03 09:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/4ee24366d09a9239bb2c4207a5008111.png" group-title="未开赛",哥伦甲-国民竞技VS圣塔菲 12-03 09:30:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4671065
+#EXTINF:-1 tvg-name="美职联-圣路易斯城VS洛杉矶FC 12-03 09:30:00[汤米]" tvg-logo="https://cdn.sportnanoapi.com/football/team/8adf954bc3f72a6287b83d3b946b7d0b.png" group-title="未开赛",美职联-圣路易斯城VS洛杉矶FC 12-03 09:30:00[汤米]
+https://4d8c61fa-zbpull2.xunwn.com/live/433427912024951638.flv
+#EXTINF:-1 tvg-name="美职联-圣路易斯城VS洛杉矶FC 12-03 09:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/8adf954bc3f72a6287b83d3b946b7d0b.png" group-title="未开赛",美职联-圣路易斯城VS洛杉矶FC 12-03 09:30:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4673891
+#EXTINF:-1 tvg-name="墨西超-托卢卡VS蓝十字 12-03 10:00:00[路飞]" tvg-logo="https://cdn.sportnanoapi.com/football/team/725ccd5793be6b4f8dd917170dd17d04.png" group-title="未开赛",墨西超-托卢卡VS蓝十字 12-03 10:00:00[路飞]
+https://4d8c61fa-zbpull2.xunwn.com/live/433607176079881595.flv
+#EXTINF:-1 tvg-name="墨西超-托卢卡VS蓝十字 12-03 10:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/725ccd5793be6b4f8dd917170dd17d04.png" group-title="未开赛",墨西超-托卢卡VS蓝十字 12-03 10:00:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4673917
+#EXTINF:-1 tvg-name="NBA-太阳VS国王 12-03 10:00:00[久久]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png" group-title="未开赛",NBA-太阳VS国王 12-03 10:00:00[久久]
+https://3cf60a13-zbpull3.sdhuahang.net/live/433709277832264295.flv
+#EXTINF:-1 tvg-name="NBA-太阳VS国王 12-03 10:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png" group-title="未开赛",NBA-太阳VS国王 12-03 10:00:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931776
+#EXTINF:-1 tvg-name="美职联-圣何塞地震VS休斯敦迪纳摩 12-03 11:00:00[老麦]" tvg-logo="https://cdn.sportnanoapi.com/football/team/7079d708b4e391c0c26b20da7b2fb32c.png" group-title="未开赛",美职联-圣何塞地震VS休斯敦迪纳摩 12-03 11:00:00[老麦]
+https://4d8c61fa-zbpull2.xunwn.com/live/433810399881982840.flv
+#EXTINF:-1 tvg-name="美职联-圣何塞地震VS休斯敦迪纳摩 12-03 11:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/7079d708b4e391c0c26b20da7b2fb32c.png" group-title="未开赛",美职联-圣何塞地震VS休斯敦迪纳摩 12-03 11:00:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4673877
+#EXTINF:-1 tvg-name="NBA-快船VS森林狼 12-03 11:30:00[冠希]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png" group-title="未开赛",NBA-快船VS森林狼 12-03 11:30:00[冠希]
+https://4d8c61fa-zbpull2.xunwn.com/live/433873903815266465.flv
+#EXTINF:-1 tvg-name="NBA-快船VS森林狼 12-03 11:30:00[老K]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png" group-title="未开赛",NBA-快船VS森林狼 12-03 11:30:00[老K]
+https://4d8c61fa-zbpull2.xunwn.com/live/433931837437281271.flv
+#EXTINF:-1 tvg-name="NBA-快船VS森林狼 12-03 11:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png" group-title="未开赛",NBA-快船VS森林狼 12-03 11:30:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3931777
+#EXTINF:-1 tvg-name="澳女篮-阿德莱德闪电女篮VS南区飞人女篮 12-03 16:00:00[清枫]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/d08a111d5ed37a380093202fd5a277ff.png" group-title="未开赛",澳女篮-阿德莱德闪电女篮VS南区飞人女篮 12-03 16:00:00[清枫]
+https://4d8c61fa-zbpull2.xunwn.com/live/433980533708370954.flv
+#EXTINF:-1 tvg-name="澳女篮-阿德莱德闪电女篮VS南区飞人女篮 12-03 16:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/d08a111d5ed37a380093202fd5a277ff.png" group-title="未开赛",澳女篮-阿德莱德闪电女篮VS南区飞人女篮 12-03 16:00:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3925797
+#EXTINF:-1 tvg-name="乌兹超-塔什干棉农VS索格迪纳吉扎克 12-03 17:00:00[优优]" tvg-logo="https://cdn.sportnanoapi.com/football/team/78dd333913352de8fc4e8b0834636245.png" group-title="未开赛",乌兹超-塔什干棉农VS索格迪纳吉扎克 12-03 17:00:00[优优]
+https://4d8c61fa-zbpull2.xunwn.com/live/434100305233995592.flv
+#EXTINF:-1 tvg-name="乌兹超-塔什干棉农VS索格迪纳吉扎克 12-03 17:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/78dd333913352de8fc4e8b0834636245.png" group-title="未开赛",乌兹超-塔什干棉农VS索格迪纳吉扎克 12-03 17:00:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4488218
+#EXTINF:-1 tvg-name="缅甸联-伊斯佩VS掸邦联 12-03 17:00:00[甜甜酱]" tvg-logo="https://cdn.sportnanoapi.com/football/team/47751f681935a504ad45c35e813c6baf.png" group-title="未开赛",缅甸联-伊斯佩VS掸邦联 12-03 17:00:00[甜甜酱]
+https://4d8c61fa-zbpull2.xunwn.com/live/434202611039881245.flv
+#EXTINF:-1 tvg-name="缅甸联-伊斯佩VS掸邦联 12-03 17:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/47751f681935a504ad45c35e813c6baf.png" group-title="未开赛",缅甸联-伊斯佩VS掸邦联 12-03 17:00:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4640972
+#EXTINF:-1 tvg-name="NBL-布里斯班子弹VS珀斯野猫 12-03 17:00:00[久久]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/80aa7ed27d9b9efbe7ac8b3d6e3798ef.png" group-title="未开赛",NBL-布里斯班子弹VS珀斯野猫 12-03 17:00:00[久久]
+https://4d8c61fa-zbpull2.xunwn.com/live/450237442715589641.flv
+#EXTINF:-1 tvg-name="NBL-布里斯班子弹VS珀斯野猫 12-03 17:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/80aa7ed27d9b9efbe7ac8b3d6e3798ef.png" group-title="未开赛",NBL-布里斯班子弹VS珀斯野猫 12-03 17:00:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3925948
+#EXTINF:-1 tvg-name="亚冠二级-阿德莱德联VS巴吞联 12-03 18:00:00[冠希]" tvg-logo="https://cdn.sportnanoapi.com/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png" group-title="未开赛",亚冠二级-阿德莱德联VS巴吞联 12-03 18:00:00[冠希]
+https://4d8c61fa-zbpull2.xunwn.com/live/435550704604779208.flv
+#EXTINF:-1 tvg-name="亚冠二级-阿德莱德联VS巴吞联 12-03 18:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png" group-title="未开赛",亚冠二级-阿德莱德联VS巴吞联 12-03 18:00:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4621361
+#EXTINF:-1 tvg-name="亚冠二级-狮城水手VS大埔 12-03 18:00:00[老默]" tvg-logo="https://cdn.sportnanoapi.com/football/team/a17724405028a3e21a2a2372736aa757.png" group-title="未开赛",亚冠二级-狮城水手VS大埔 12-03 18:00:00[老默]
+https://4d8c61fa-zbpull2.xunwn.com/live/435595947171230989.flv
+#EXTINF:-1 tvg-name="亚冠二级-狮城水手VS大埔 12-03 18:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/a17724405028a3e21a2a2372736aa757.png" group-title="未开赛",亚冠二级-狮城水手VS大埔 12-03 18:00:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4621369
+#EXTINF:-1 tvg-name="亚冠二级-町田泽维亚VS淡滨尼流浪者 12-03 18:00:00[小鱼]" tvg-logo="https://cdn.sportnanoapi.com/football/team/539c489a7bd94dd9d785308fd0f0a6b9.png" group-title="未开赛",亚冠二级-町田泽维亚VS淡滨尼流浪者 12-03 18:00:00[小鱼]
+https://4d8c61fa-zbpull2.xunwn.com/live/435644043157379334.flv
+#EXTINF:-1 tvg-name="亚冠二级-町田泽维亚VS淡滨尼流浪者 12-03 18:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/539c489a7bd94dd9d785308fd0f0a6b9.png" group-title="未开赛",亚冠二级-町田泽维亚VS淡滨尼流浪者 12-03 18:00:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4621375
+#EXTINF:-1 tvg-name="亚冠二级-上海申花VS柴桢 12-03 18:00:00[亨利]" tvg-logo="https://cdn.sportnanoapi.com/football/team/e8327d4681b4a73c83be9fe087b30721.png" group-title="未开赛",亚冠二级-上海申花VS柴桢 12-03 18:00:00[亨利]
+https://4d8c61fa-zbpull2.xunwn.com/live/435689773015177917.flv
+#EXTINF:-1 tvg-name="亚冠二级-上海申花VS柴桢 12-03 18:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/e8327d4681b4a73c83be9fe087b30721.png" group-title="未开赛",亚冠二级-上海申花VS柴桢 12-03 18:00:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4621377
+#EXTINF:-1 tvg-name="韩篮甲-昌原LG猎隼VS安养赤红火箭 12-03 18:00:00[开哥]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/b3a61f88692a8a3836f3b93ba65b98da.png" group-title="未开赛",韩篮甲-昌原LG猎隼VS安养赤红火箭 12-03 18:00:00[开哥]
+https://4d8c61fa-zbpull2.xunwn.com/live/435829028100655493.flv
+#EXTINF:-1 tvg-name="韩篮甲-昌原LG猎隼VS安养赤红火箭 12-03 18:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/b3a61f88692a8a3836f3b93ba65b98da.png" group-title="未开赛",韩篮甲-昌原LG猎隼VS安养赤红火箭 12-03 18:00:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3933830
+#EXTINF:-1 tvg-name="韩篮甲-高阳索诺天枪VS首尔SK骑士 12-03 18:00:00[灯爷]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4a5ba2f4b39c4cb6db259ed9fb916da1.png" group-title="未开赛",韩篮甲-高阳索诺天枪VS首尔SK骑士 12-03 18:00:00[灯爷]
+https://4d8c61fa-zbpull2.xunwn.com/live/435785446206275512.flv
+#EXTINF:-1 tvg-name="韩篮甲-高阳索诺天枪VS首尔SK骑士 12-03 18:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4a5ba2f4b39c4cb6db259ed9fb916da1.png" group-title="未开赛",韩篮甲-高阳索诺天枪VS首尔SK骑士 12-03 18:00:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3933880
+#EXTINF:-1 tvg-name="乌兹超-缔造者VS克孜勒库姆 12-03 19:15:00[老麦]" tvg-logo="https://cdn.sportnanoapi.com/football/team/6e8f68d93b3613b3d8229a1403dbb7e1.png" group-title="未开赛",乌兹超-缔造者VS克孜勒库姆 12-03 19:15:00[老麦]
+https://4d8c61fa-zbpull2.xunwn.com/live/435920445286584580.flv
+#EXTINF:-1 tvg-name="乌兹超-缔造者VS克孜勒库姆 12-03 19:15:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/6e8f68d93b3613b3d8229a1403dbb7e1.png" group-title="未开赛",乌兹超-缔造者VS克孜勒库姆 12-03 19:15:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4488212
+#EXTINF:-1 tvg-name="乌兹超-塔什干火车头VS布哈拉 12-03 19:15:00[汤米]" tvg-logo="https://cdn.sportnanoapi.com/football/team/861b0ac69ac20155f30c2ebe6ad8ff05.png" group-title="未开赛",乌兹超-塔什干火车头VS布哈拉 12-03 19:15:00[汤米]
+https://4d8c61fa-zbpull2.xunwn.com/live/435874044165828687.flv
+#EXTINF:-1 tvg-name="乌兹超-塔什干火车头VS布哈拉 12-03 19:15:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/861b0ac69ac20155f30c2ebe6ad8ff05.png" group-title="未开赛",乌兹超-塔什干火车头VS布哈拉 12-03 19:15:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4488214
+#EXTINF:-1 tvg-name="WCBA-山东赤水河酒女篮VS上海浦发银行女篮 12-03 19:30:00[小熊]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/7a5dd1e3f6bffdc47b90bea563134aa2.png" group-title="未开赛",WCBA-山东赤水河酒女篮VS上海浦发银行女篮 12-03 19:30:00[小熊]
+https://4d8c61fa-zbpull2.xunwn.com/live/436019151712800225.flv
+#EXTINF:-1 tvg-name="WCBA-山东赤水河酒女篮VS上海浦发银行女篮 12-03 19:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/7a5dd1e3f6bffdc47b90bea563134aa2.png" group-title="未开赛",WCBA-山东赤水河酒女篮VS上海浦发银行女篮 12-03 19:30:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3958925
+#EXTINF:-1 tvg-name="WCBA-江苏南钢女篮VS武汉盛帆黄鹤女篮 12-03 19:30:00[阿伦]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/31cb7287295a89750e0489d65325d7e4.png" group-title="未开赛",WCBA-江苏南钢女篮VS武汉盛帆黄鹤女篮 12-03 19:30:00[阿伦]
+https://4d8c61fa-zbpull2.xunwn.com/live/435963555750493403.flv
+#EXTINF:-1 tvg-name="WCBA-江苏南钢女篮VS武汉盛帆黄鹤女篮 12-03 19:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/31cb7287295a89750e0489d65325d7e4.png" group-title="未开赛",WCBA-江苏南钢女篮VS武汉盛帆黄鹤女篮 12-03 19:30:00[动画]
+https://tracker.namitiyu.com/zh/version_3d/basketball?profile=28KaSdu3QtpHm&id=3958926
+#EXTINF:-1 tvg-name="亚冠二级-杰志VS古晋城 12-03 20:15:00[老默]" tvg-logo="https://cdn.sportnanoapi.com/football/team/8d9561a580262bbe28642af67c42cf83.png" group-title="未开赛",亚冠二级-杰志VS古晋城 12-03 20:15:00[老默]
+https://4d8c61fa-zbpull2.xunwn.com/live/436143407570718927.flv
+#EXTINF:-1 tvg-name="亚冠二级-杰志VS古晋城 12-03 20:15:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/8d9561a580262bbe28642af67c42cf83.png" group-title="未开赛",亚冠二级-杰志VS古晋城 12-03 20:15:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4621392
+#EXTINF:-1 tvg-name="亚冠二级-金边皇冠VS江原FC 12-03 20:15:00[小鱼]" tvg-logo="https://cdn.sportnanoapi.com/football/team/03dd1707147dbd5897a8dcae40991e2c.png" group-title="未开赛",亚冠二级-金边皇冠VS江原FC 12-03 20:15:00[小鱼]
+https://4d8c61fa-zbpull2.xunwn.com/live/436188849044199505.flv
+#EXTINF:-1 tvg-name="亚冠二级-金边皇冠VS江原FC 12-03 20:15:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/03dd1707147dbd5897a8dcae40991e2c.png" group-title="未开赛",亚冠二级-金边皇冠VS江原FC 12-03 20:15:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4621394
+#EXTINF:-1 tvg-name="阿联酋超-阿布扎比统一VS迪拜祈祷 12-03 20:45:00[红豆]" tvg-logo="https://cdn.sportnanoapi.com/football/team/21da55d164e80f29bdfd9f8cef55a76b.png" group-title="未开赛",阿联酋超-阿布扎比统一VS迪拜祈祷 12-03 20:45:00[红豆]
+https://4d8c61fa-zbpull2.xunwn.com/live/436256713245859913.flv
+#EXTINF:-1 tvg-name="阿联酋超-阿布扎比统一VS迪拜祈祷 12-03 20:45:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/21da55d164e80f29bdfd9f8cef55a76b.png" group-title="未开赛",阿联酋超-阿布扎比统一VS迪拜祈祷 12-03 20:45:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4656920
+#EXTINF:-1 tvg-name="卡塔尔联-北方VS多哈阿拉伯人 12-03 21:00:00[刀仔]" tvg-logo="https://cdn.sportnanoapi.com/football/team/af47207f36a49c89502312138e54f6a7.png" group-title="未开赛",卡塔尔联-北方VS多哈阿拉伯人 12-03 21:00:00[刀仔]
+https://4d8c61fa-zbpull2.xunwn.com/live/436304449542967602.flv
+#EXTINF:-1 tvg-name="卡塔尔联-北方VS多哈阿拉伯人 12-03 21:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/af47207f36a49c89502312138e54f6a7.png" group-title="未开赛",卡塔尔联-北方VS多哈阿拉伯人 12-03 21:00:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4671803
+#EXTINF:-1 tvg-name="U17世界杯-意大利U17VS比利时U17 12-03 21:00:00[鸿运]" tvg-logo="https://cdn.sportnanoapi.com/football/team/775bc655c77d679c193f1982dac04668.png" group-title="未开赛",U17世界杯-意大利U17VS比利时U17 12-03 21:00:00[鸿运]
+https://4d8c61fa-zbpull2.xunwn.com/live/436379515559332151.flv
+#EXTINF:-1 tvg-name="U17世界杯-意大利U17VS比利时U17 12-03 21:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/775bc655c77d679c193f1982dac04668.png" group-title="未开赛",U17世界杯-意大利U17VS比利时U17 12-03 21:00:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4674478
+#EXTINF:-1 tvg-name="U17世界杯-克罗地亚U17VS阿根廷U17 12-03 22:00:00[小熊]" tvg-logo="https://cdn.sportnanoapi.com/football/team/0c383e8deecbd58d5cbdfd324132b91f.png" group-title="未开赛",U17世界杯-克罗地亚U17VS阿根廷U17 12-03 22:00:00[小熊]
+https://4d8c61fa-zbpull2.xunwn.com/live/436425225299433252.flv
+#EXTINF:-1 tvg-name="U17世界杯-克罗地亚U17VS阿根廷U17 12-03 22:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/0c383e8deecbd58d5cbdfd324132b91f.png" group-title="未开赛",U17世界杯-克罗地亚U17VS阿根廷U17 12-03 22:00:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4674479
+#EXTINF:-1 tvg-name="沙特联-利雅得青年人VS达曼协作 12-03 22:40:00[飞哥]" tvg-logo="https://cdn.sportnanoapi.com/football/team/b16d1e3b04364c5cd64203d8b4ef76e2.png" group-title="未开赛",沙特联-利雅得青年人VS达曼协作 12-03 22:40:00[飞哥]
+https://4d8c61fa-zbpull2.xunwn.com/live/436470629333973158.flv
+#EXTINF:-1 tvg-name="沙特联-利雅得青年人VS达曼协作 12-03 22:40:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/b16d1e3b04364c5cd64203d8b4ef76e2.png" group-title="未开赛",沙特联-利雅得青年人VS达曼协作 12-03 22:40:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4599663
+#EXTINF:-1 tvg-name="沙特联-布赖代合作VS艾卜哈 12-03 22:45:00[大宝]" tvg-logo="https://cdn.sportnanoapi.com/football/team/440da1fad5d16ada9a9742bf5d14c98e.png" group-title="未开赛",沙特联-布赖代合作VS艾卜哈 12-03 22:45:00[大宝]
+https://4d8c61fa-zbpull2.xunwn.com/live/436512792918706436.flv
+#EXTINF:-1 tvg-name="沙特联-布赖代合作VS艾卜哈 12-03 22:45:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/440da1fad5d16ada9a9742bf5d14c98e.png" group-title="未开赛",沙特联-布赖代合作VS艾卜哈 12-03 22:45:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4599664
+#EXTINF:-1 tvg-name="U17世界杯-巴西U17VS摩洛哥U17 12-03 23:00:00[一鸣]" tvg-logo="https://cdn.sportnanoapi.com/football/team/99bf3d153d4bf67d640051a1af322505.png" group-title="未开赛",U17世界杯-巴西U17VS摩洛哥U17 12-03 23:00:00[一鸣]
+https://4d8c61fa-zbpull2.xunwn.com/live/436562632688463151.flv
+#EXTINF:-1 tvg-name="U17世界杯-巴西U17VS摩洛哥U17 12-03 23:00:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/99bf3d153d4bf67d640051a1af322505.png" group-title="未开赛",U17世界杯-巴西U17VS摩洛哥U17 12-03 23:00:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4674480
+#EXTINF:-1 tvg-name="阿联酋超-阿布扎比半岛VS艾因 12-03 23:25:00[懂哥]" tvg-logo="https://cdn.sportnanoapi.com/football/team/9352b8e0b9515b84abf716a32c42777e.png" group-title="未开赛",阿联酋超-阿布扎比半岛VS艾因 12-03 23:25:00[懂哥]
+https://4d8c61fa-zbpull2.xunwn.com/live/436718915383290784.flv
+#EXTINF:-1 tvg-name="阿联酋超-阿布扎比半岛VS艾因 12-03 23:25:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/9352b8e0b9515b84abf716a32c42777e.png" group-title="未开赛",阿联酋超-阿布扎比半岛VS艾因 12-03 23:25:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4656921
+#EXTINF:-1 tvg-name="卡塔尔联-多哈国民VS萨德 12-03 23:30:00[伊布]" tvg-logo="https://cdn.sportnanoapi.com/football/team/99b9e5475b90aa5b91fe68685bcd5e78.png" group-title="未开赛",卡塔尔联-多哈国民VS萨德 12-03 23:30:00[伊布]
+https://4d8c61fa-zbpull2.xunwn.com/live/436766331663845125.flv
+#EXTINF:-1 tvg-name="卡塔尔联-多哈国民VS萨德 12-03 23:30:00[动画]" tvg-logo="https://cdn.sportnanoapi.com/football/team/99b9e5475b90aa5b91fe68685bcd5e78.png" group-title="未开赛",卡塔尔联-多哈国民VS萨德 12-03 23:30:00[动画]
+https://widgets-livetracker.nami.com/zh/football?profile=g5wv7un4dtkipwz&id=4671804
 #EXTINF:-1 tvg-name="更新缓存" tvg-logo="" group-title="更新缓存",更新缓存
 http://iptv.cqshushu.com/jzb25.php?type=m3u&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5&refresh=1
 #EXTINF:-1 tvg-name="Token过期" tvg-logo="" group-title="更新缓存",过期时间:2026-12-09 00:41:16
 https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]门兴 VS 达姆施塔特03:45[线路T1]
-video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/sd-1-4664526.m3u8?txSecret=574d73d4c8f7a1dd8212a091f77911fc&txTime=6B105BB0
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]门兴 VS 达姆施塔特03:45[线路T2]
-video://https://github.liveplayer.eu/vvideo/0c6f491f03fef07d3ae25686b01fa8341283d1e3ac94b2b09912cfb4b203684a.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]门兴 VS 达姆施塔特03:45[线路T3]
-video://https://github.liveplayer.eu/bv/782b387d590cc84858fe7edde69787e31f9cfff84afcd0ad3a3c766ca75ca331.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]拜仁 VS 柏林赫塔03:45[国内线路⑤]
-video://http://play.sportsteam368.com/play/wlive/?id=d6bcc479f691a2edd7f14f34db0af717&id2=
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]拜仁 VS 柏林赫塔03:45[线路T1]
-video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/sd-1-4664520.m3u8?txSecret=89075918daddbb860e431e09a2d0bd76&txTime=6B105BB0
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]拜仁 VS 柏林赫塔03:45[线路T3]
-video://https://github.liveplayer.eu/vvideo/d4e4e0cb6e8605f8bec046ff2192199c3b7b87c30da9fa067cd44bc4b154913b.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]拜仁 VS 柏林赫塔03:45[线路T5]
-video://https://taifood-blog.asia/embed/german-cup/2026-12-01/bay-bsc
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]拜仁 VS 柏林赫塔03:45[线路T6]
-video://https://taifood-blog.asia/embed/german-cup/2026-12-01/bay-bsc_540p
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]拜仁 VS 柏林赫塔03:45[线路T2]
-video://https://github.liveplayer.eu/vvideo/7488b48fe7a120f36e7449f01ec4adf5fb582fcc524c18496a72dda395faf69b.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]拜仁 VS 柏林赫塔03:45[线路T4]
-video://https://github.liveplayer.eu/bv/5fbed76ae42bb6476bbb1c7a4c37e0ea7f6d557506784aea3d4bcd67063f55c4.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]考文垂 VS 伊普斯维奇04:00[国内线路 M⑤]
-video://http://play.sportsteam368.com/play/mgxl/?id=00584158&id2=
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]考文垂 VS 伊普斯维奇04:00[国内线路⑥]
-video://http://play.sportsteam368.com/play/wlive/?id=f0d835f3ee40d4b37a87efa05ae0e99e&id2=
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]考文垂 VS 伊普斯维奇04:00[线路T1]
-video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/hd-en-1-4558559.m3u8?txSecret=64c381de2ecab39d27e36361c3850537&txTime=6B106330
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]考文垂 VS 伊普斯维奇04:00[线路T2]
-video://https://github.liveplayer.eu/vvideo/3317a081925faf1361551b18925b01886e5cb97ef957e26a5dc284600d730e9a.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]考文垂 VS 伊普斯维奇04:00[线路T3]
-video://https://github.liveplayer.eu/vvideo/128d0675dbe72fd9668701211073fa212db7e4567aa8f0fc405bb228ffb2af63.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]考文垂 VS 伊普斯维奇04:00[线路T4]
-video://https://github.liveplayer.eu/bv/6db757f291ffdf3301dfdd0b6720abbe40a3f27f320c65b12a813b4a872e1f98.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]考文垂 VS 伊普斯维奇04:00[HD | Stan Sport]
-video://https://taifood-blog.asia/embed/pl/2026-12-01/cov-ips
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]考文垂 VS 伊普斯维奇04:00[SD | Stan Sport]
-video://https://taifood-blog.asia/embed/pl/2026-12-01/cov-ips_540p
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]考文垂 VS 伊普斯维奇04:00[4K | Stan 4K]
-video://https://taifood-blog.asia/embed/coventry-city-vs-ipswich-town-33270
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]考文垂 VS 伊普斯维奇04:00[4K | Fubo 4K]
-video://https://taifood-blog.asia/embed/coventry-city-vs-ipswich-town-33271
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]埃斯特雷马杜拉 VS 皇家贝蒂斯04:00[线路T1]
-video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/sd-1-4673349.m3u8?txSecret=6a492a575a3727d1918573cbf5221a42&txTime=6B106330
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]埃斯特雷马杜拉 VS 皇家贝蒂斯04:00[线路T2]
-video://https://github.liveplayer.eu/vvideo/e25d66f0f6eca8b7994553d3ae25affd3cd19259f88a1d916a20bc5fd477c0d5.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]埃斯特雷马杜拉 VS 皇家贝蒂斯04:00[线路T3]
-video://https://github.liveplayer.eu/bv/13b0e7dc555e3ba89f3c3b9ae99eb009cbdb1fe3d1ce705f8e8ece570a9ee962.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]CE欧罗巴 VS 巴列卡诺04:00[线路T1]
-video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/sd-1-4673351.m3u8?txSecret=39aca63504701f4f6eaaafef7c05b007&txTime=6B106330
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]CE欧罗巴 VS 巴列卡诺04:00[线路T2]
-video://https://github.liveplayer.eu/vvideo/62109928bc981b626fb9538be0d1220c13b2b5c4351c0d9234acf8121d052b69.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]CE欧罗巴 VS 巴列卡诺04:00[线路T3]
-video://https://github.liveplayer.eu/bv/e9d0b8ad29f30b6cc89fbeb23ca7a932fc0ae87e969abb25c0cb07355bbd6413.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]卡塔赫纳 VS 埃尔切04:00[线路T1]
-video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/sd-1-4673350.m3u8?txSecret=818f60ff0852bcd104558e66aaba2a1c&txTime=6B106330
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]卡塔赫纳 VS 埃尔切04:00[线路T2]
-video://https://github.liveplayer.eu/vvideo/60f1c168f2f2b64699b9cd1341074c4da671fa663f6e98d5cbbc666abdd737fe.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]卡塔赫纳 VS 埃尔切04:00[线路T3]
-video://https://github.liveplayer.eu/bv/eee48e30a8173eacb3f726bc34994975297910d69ea82956aba756feb556f4c2.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]努曼西亚 VS 毕尔巴鄂竞技04:00[线路T1]
-video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/sd-1-4673352.m3u8?txSecret=69998d8834561f7dff0078da4445431e&txTime=6B106330
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]努曼西亚 VS 毕尔巴鄂竞技04:00[线路T2]
-video://https://github.liveplayer.eu/vvideo/0f29074241e1b6419b9a86d1fa0c5dfaa2054177010e30f735a4e95753c57ab4.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]努曼西亚 VS 毕尔巴鄂竞技04:00[线路T3]
-video://https://github.liveplayer.eu/bv/ae71829da7ad484a050e018c33af0a7f6a5bf31c4859022edf19c7e066c711a4.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]吉纳斯提卡 VS 阿拉维斯04:00[线路T1]
-video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/sd-1-4673348.m3u8?txSecret=577fecf73cc43b5c033441ae5e5e25c0&txTime=6B106330
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]吉纳斯提卡 VS 阿拉维斯04:00[线路T2]
-video://https://github.liveplayer.eu/vvideo/41186625c91c2d6b8ca183309f054712834de6e59b2e81f8f8350205ccd8ee53.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]吉纳斯提卡 VS 阿拉维斯04:00[线路T3]
-video://https://github.liveplayer.eu/bv/76c2937036733c092dbdf2acdfa3f629df2d1670610eb6e22bb0dbedc5c2633c.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]国际米兰 VS 热那亚04:00[国内线路 M④]
-video://http://play.sportsteam368.com/play/mgxl/?id=00593719&id2=
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]国际米兰 VS 热那亚04:00[国内线路⑤]
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]波鸿 VS 奥格斯堡03:45[线路T1]
+video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/sd-1-4664522.m3u8?txSecret=ac67a3da2ea378432ad24475e668c9f5&txTime=6B11ADA9
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]波鸿 VS 奥格斯堡03:45[线路T2]
+video://https://github.liveplayer.eu/vvideo/865e3e4e3863dda83e1d8129e4170732302f1af47a9ae7255615bf8a35524bb8.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]波鸿 VS 奥格斯堡03:45[线路T3]
+video://https://github.liveplayer.eu/bv/76071387890600496b27958ee011f017b63f476c580951c14d3bc7338d9eeb42.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]法兰克福 VS 多特蒙德03:45[线路T1]
+video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/sd-1-4664524.m3u8?txSecret=f838c5a49307dfc1b2c6ce87200db55e&txTime=6B11ADA9
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]法兰克福 VS 多特蒙德03:45[线路T2]
+video://https://github.liveplayer.eu/vvideo/cc948e7e8b77c15f9adcb4c6fed5fe9386667eabb37a4616965082669d075c36.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]法兰克福 VS 多特蒙德03:45[线路T3]
+video://https://github.liveplayer.eu/bv/c2c21acddf1aa4810cd4c898f6dd1ad1723ac6ef3a0803596c12a60d9acaac80.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]阿罗萨 VS 塞尔塔04:00[线路T1]
+video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/sd-1-4673362.m3u8?txSecret=17c952e2f4a652328698c0b623db0d35&txTime=6B11B439
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]阿罗萨 VS 塞尔塔04:00[线路T2]
+video://https://github.liveplayer.eu/vvideo/574bbc050c6b5f0cb8ccdab1ff931f9afff48d9011beaf56398893daa9fc1b63.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]阿罗萨 VS 塞尔塔04:00[线路T3]
+video://https://github.liveplayer.eu/bv/a567dcb5f0efcf6d068f42aba337f5aeb282f59a6a1a37f50cd1cf9c386542ee.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]塞斯陶河 VS 比利亚雷亚尔04:00[线路T1]
+video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/sd-1-4673363.m3u8?txSecret=fc72aaec9dcd158db2982269a91b4ee0&txTime=6B11B439
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]塞斯陶河 VS 比利亚雷亚尔04:00[线路T2]
+video://https://github.liveplayer.eu/vvideo/32dac4055f17b1824e15a01bbb58001396a12383fa0e786080f6d1832a67e755.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]塞斯陶河 VS 比利亚雷亚尔04:00[线路T3]
+video://https://github.liveplayer.eu/bv/06e4e96edf5c453839522b6fea11b3fa08ff4470e8c26e4c30e732dc9b7114d3.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]瑞欧马加达宏达 VS 马洛卡04:00[线路T1]
+video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/sd-1-4673364.m3u8?txSecret=703aef27571f8a5beaa18719feef7eb9&txTime=6B11B439
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]瑞欧马加达宏达 VS 马洛卡04:00[线路T2]
+video://https://github.liveplayer.eu/vvideo/3f22d50b4195249304aa4e5efc638425d2977d717b9ae488e852048c323e9500.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]瑞欧马加达宏达 VS 马洛卡04:00[线路T3]
+video://https://github.liveplayer.eu/bv/626cdad3f04c0548f8d6d6a552444a0ce7a2c12b4341f13bdf67558ea6c792b8.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [意杯]科莫 VS 克雷莫纳04:00[线路T1]
+video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/hd-en-1-4639282.m3u8?txSecret=d9434c015e5b5d057bc86c1de9945dc8&txTime=6B11B439
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [意杯]科莫 VS 克雷莫纳04:00[线路T2]
+video://https://github.liveplayer.eu/vvideo/b591593ef6385e6f6bcfa7f886f22e419f5bb058d52b57af58b8d36d57b5a951.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [意杯]科莫 VS 克雷莫纳04:00[线路T3]
+video://https://github.liveplayer.eu/vvideo/91ac29d4a309e4120c7e1f71fd35c48d4dd15c4343671da96b94fff84b9398b4.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [意杯]科莫 VS 克雷莫纳04:00[线路T4]
+video://https://github.liveplayer.eu/bv/54207c3a7e0cc6b223e87d0f6fcc822d9d4e3194309153462cf2c15060f3c7fd.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]阿斯顿维拉 VS 埃弗顿04:15[国内线路 M④]
+video://http://play.sportsteam368.com/play/mgxl/?id=00584161&id2=
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]阿斯顿维拉 VS 埃弗顿04:15[国内线路⑤]
+video://http://play.sportsteam368.com/play/wlive/?id=9bdd05274eb9f77aa3a17ec29d78bf6c&id2=
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]阿斯顿维拉 VS 埃弗顿04:15[线路T1]
+video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/hd-en-1-4558552.m3u8?txSecret=8fbdccc29d7b9e732d3c6a406bf4d784&txTime=6B11B439
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]阿斯顿维拉 VS 埃弗顿04:15[线路T2]
+video://https://github.liveplayer.eu/vvideo/e491fb50b697cdab57db2eac85d37c1a03f6ca8d55d003d37b089b25efc9cfb8.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]阿斯顿维拉 VS 埃弗顿04:15[线路T3]
+video://https://github.liveplayer.eu/vvideo/8bd078c62add166cb5c2c4878044e6fd1f6601b37b5388bcd8d158dd864b1597.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]阿斯顿维拉 VS 埃弗顿04:15[线路T4]
+video://https://github.liveplayer.eu/bv/d159737863218f6681fa16c9411b72c28d046fe6dc024a1381790f4eb4745074.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]阿斯顿维拉 VS 埃弗顿04:15[线路T5]
+video://https://taifood-blog.asia/embed/pl/2026-12-02/avl-eve
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]阿斯顿维拉 VS 埃弗顿04:15[线路T6]
+video://https://taifood-blog.asia/embed/pl/2026-12-02/avl-eve_540p
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]伯恩茅斯 VS 布莱顿04:15[国内线路 M④]
+video://http://play.sportsteam368.com/play/mgxl/?id=00584162&id2=
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]伯恩茅斯 VS 布莱顿04:15[国内线路⑤]
+video://http://play.sportsteam368.com/play/wlive/?id=1bf2b8d9f1570c3a518c5ff14886b703&id2=
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]伯恩茅斯 VS 布莱顿04:15[线路T1]
+video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/hd-en-1-4558553.m3u8?txSecret=5b2e7673ce56ff0637da8eddd335003a&txTime=6B11B439
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]伯恩茅斯 VS 布莱顿04:15[线路T2]
+video://https://github.liveplayer.eu/vvideo/8650ffc2ced4f72e387228f3ef71f47e5b65fdae4dd8da5084ada2c1298eff1f.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]伯恩茅斯 VS 布莱顿04:15[线路T3]
+video://https://github.liveplayer.eu/vvideo/4d2cfaae9babadce357e0a318dc1fea62f8c0f7118c8f4e18d9d60d2ad09aa9b.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]伯恩茅斯 VS 布莱顿04:15[线路T4]
+video://https://github.liveplayer.eu/bv/3234855f47381e2b7d4b2fe1c039e66ba7914107eac3bd35231da4e455b37b38.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]伯恩茅斯 VS 布莱顿04:15[线路T5]
+video://https://taifood-blog.asia/embed/pl/2026-12-02/bou-bha
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]伯恩茅斯 VS 布莱顿04:15[线路T6]
+video://https://taifood-blog.asia/embed/pl/2026-12-02/bou-bha_540p
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]布伦特福德 VS 阿森纳04:15[国内线路 M④]
+video://http://play.sportsteam368.com/play/mgxl/?id=00584160&id2=
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]布伦特福德 VS 阿森纳04:15[国内线路⑤]
+video://http://play.sportsteam368.com/play/wlive/?id=5e0a6e180ab86d89ba8e27232958076f&id2=
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]布伦特福德 VS 阿森纳04:15[国内线路⑥]
+video://http://play.sportsteam368.com/play/wlive/?id=7bf3baaebde4710a9cb050952174fcc5&id2=
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]布伦特福德 VS 阿森纳04:15[线路T1]
+video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/hd-en-1-4558555.m3u8?txSecret=8c26f8e6815a9bd761af1b3776b5a031&txTime=6B11B439
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]布伦特福德 VS 阿森纳04:15[线路T2]
+video://https://github.liveplayer.eu/vvideo/228ed716f8513a6b9de170ba358704ee9f688d837ca25d4a9984c54555742cdb.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]布伦特福德 VS 阿森纳04:15[线路T3]
+video://https://github.liveplayer.eu/vvideo/20e383c1102c90643f96eb433953678e15233bc6276e6ef88b319e11ece1d962.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]布伦特福德 VS 阿森纳04:15[线路T4]
+video://https://github.liveplayer.eu/bv/f271df6474940213c1f1d3c982de406928912656051e71747e1d22c810f0a0ed.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]布伦特福德 VS 阿森纳04:15[线路T5]
+video://https://taifood-blog.asia/embed/pl/2026-12-02/bre-ars
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]布伦特福德 VS 阿森纳04:15[线路T6]
+video://https://taifood-blog.asia/embed/pl/2026-12-02/bre-ars_540p
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]布伦特福德 VS 阿森纳04:15[线路T7]
+video://https://taifood-blog.asia/embed/brentford-vs-arsenal-33289
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]纽卡斯尔 VS 曼联04:15[国内线路 M④]
+video://http://play.sportsteam368.com/play/mgxl/?id=00584154&id2=
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]纽卡斯尔 VS 曼联04:15[国内线路⑤]
 video://http://play.sportsteam368.com/play/wlive/?id=f97d4facba7ac22ebd5d4f7fd8dcf25d&id2=
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]国际米兰 VS 热那亚04:00[线路T1]
-video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/hd-en-1-4646640.m3u8?txSecret=a349f6e59c9455454edc7b979361bc71&txTime=6B106330
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]国际米兰 VS 热那亚04:00[线路T2]
-video://https://github.liveplayer.eu/vvideo/1a4e67b28aa954c53dbdedd61dd377966c18a0424db446bed5c2181156d64b55.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]国际米兰 VS 热那亚04:00[线路T3]
-video://https://github.liveplayer.eu/vvideo/d94073fcc2bdc3d6f374b84d142b86f67b9a3d0debeb3cfe3859c07ba9ec11fa.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]国际米兰 VS 热那亚04:00[线路T4]
-video://https://github.liveplayer.eu/bv/502ff7357645bf0b1d0735f7719bb1fe191310acb793e567a5ff0ca44f0d1bf8.html
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]国际米兰 VS 热那亚04:00[HD | Paramount ]
-video://https://taifood-blog.asia/embed/coppa-italia/2026-12-01/int-gen
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]国际米兰 VS 热那亚04:00[SD | Paramount ]
-video://https://taifood-blog.asia/embed/coppa-italia/2026-12-01/int-gen_540p
-#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [NCAA]佐治亚大学 VS 波士顿学院06:00[线路T1]
-video://https://github.liveplayer.eu/vvideo/bd822962a9cceb7052e02a0130b2a31aefd206f8f94446c56a1dd42b9dd15932.html
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]门兴 VS 达姆施塔特03:45[国内线路③]
-http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fwen%2F%3Fid%3D19418262962ba5f9621cf1a28f0d5c51%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]门兴 VS 达姆施塔特03:45[国内线路④]
-http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fpao%2F%3Fid%3D46645261%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]门兴 VS 达姆施塔特03:45[线路Q1]
-https://hello.ooo0ooo.top/live/4664526.m3u8
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]门兴 VS 达姆施塔特03:45[线路C4]
-https://play.aarray.cn/rrty/sd-1-4664526_gqzm.m3u8?auth_key=1796158383-0-0-c293c92c411e00d492461a5e354c864e
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]拜仁 VS 柏林赫塔03:45[国内线路⑥]
-http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fwen%2F%3Fid%3D799ce5d49c7f197400b2be25accc544e%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]拜仁 VS 柏林赫塔03:45[国内线路⑦]
-http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fpao%2F%3Fid%3D46645201%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]拜仁 VS 柏林赫塔03:45[线路Q1]
-https://hello.ooo0ooo.top/live/4664520.m3u8
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]拜仁 VS 柏林赫塔03:45[线路C4]
-https://live1.hztx2020.com/live/14645759_3da139679a7b7a07b53fb70c06660af2.m3u8
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]拜仁 VS 柏林赫塔03:45[线路C5]
-https://play.aarray.cn/rrty/hd-en-1-4664520_gqzm.m3u8?auth_key=1796158525-0-0-9c2b953f85e1759e5e55837c56bf9648
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]考文垂 VS 伊普斯维奇04:00[线路C4]
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]纽卡斯尔 VS 曼联04:15[国内线路⑥]
+video://http://play.sportsteam368.com/play/wlive/?id=f0d835f3ee40d4b37a87efa05ae0e99e&id2=
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]纽卡斯尔 VS 曼联04:15[线路T1]
+video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/hd-en-1-4558571.m3u8?txSecret=7e81aff73bff8df85c2648b7adb30cc3&txTime=6B11B439
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]纽卡斯尔 VS 曼联04:15[线路T2]
+video://https://github.liveplayer.eu/vvideo/7d902a9e0893a99281cab1cfb2b7ff65061f97adf2e38133d7cb38eba00f48dd.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]纽卡斯尔 VS 曼联04:15[线路T3]
+video://https://github.liveplayer.eu/vvideo/924c864f1fe2dfb74b09d7810e25dbbc2725590d2a150cea9c4de6084d4481de.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]纽卡斯尔 VS 曼联04:15[线路T4]
+video://https://github.liveplayer.eu/bv/a6c637f70d6c1c9a58509268151fd5981da2682732be5bcc57082ea946607bac.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]纽卡斯尔 VS 曼联04:15[线路T5]
+video://https://taifood-blog.asia/embed/pl/2026-12-02/new-mun
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]纽卡斯尔 VS 曼联04:15[线路T6]
+video://https://taifood-blog.asia/embed/pl/2026-12-02/new-mun_540p
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西甲]巴塞罗那 VS 马竞04:30[国内线路 M⑤]
+video://http://play.sportsteam368.com/play/mgxl/?id=00586046&id2=
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西甲]巴塞罗那 VS 马竞04:30[国内线路⑥]
+video://http://play.sportsteam368.com/play/wlive/?id=0e478dc80710f48596b0938b3fdd7a34&id2=
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西甲]巴塞罗那 VS 马竞04:30[国内线路⑦]
+video://http://play.sportsteam368.com/play/wlive/?id=6ffb12c0fdafe1e426fc045fcda6002d&id2=
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西甲]巴塞罗那 VS 马竞04:30[线路T1]
+video://https://github.liveplayer.eu/?url=https://pul-tenm.gkykp.com/live/hd-en-1-4565599.m3u8?txSecret=2de2cbbffb0ee43bbd45d2852b3440c4&txTime=6B11BBB9
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西甲]巴塞罗那 VS 马竞04:30[线路T2]
+video://https://github.liveplayer.eu/vvideo/6d27b41b2602adf204c4ef16bea751ab7c42658b4d61d669790d4f1d4047992a.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西甲]巴塞罗那 VS 马竞04:30[线路T3]
+video://https://github.liveplayer.eu/vvideo/a32efe226b3b71da895cb69ad93c9cf0385600279e20889096c85745b9bb36a6.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西甲]巴塞罗那 VS 马竞04:30[线路T4]
+video://https://github.liveplayer.eu/bv/44e428e2d8c0cca279688112c4c9333f6e695893305c35a029cadcc1f28764c1.html
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西甲]巴塞罗那 VS 马竞04:30[线路T5]
+video://https://taifood-blog.asia/embed/laliga/2026-12-02/bar-atm
+#EXTINF:-1 group-title="WEB(X5内核)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西甲]巴塞罗那 VS 马竞04:30[线路T6]
+video://https://taifood-blog.asia/embed/laliga/2026-12-02/bar-atm_540p
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]波鸿 VS 奥格斯堡03:45[线路D1]
+https://hello.ooo0ooo.top/live/4664522.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]波鸿 VS 奥格斯堡03:45[线路C4]
+https://play.aarray.cn/rrty/sd-1-4664522_gqzm.m3u8?auth_key=1796244150-0-0-1d4b21626c275cd1a6af450f7e729201
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]法兰克福 VS 多特蒙德03:45[线路Q1]
+https://hello.ooo0ooo.top/live/4664524.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]法兰克福 VS 多特蒙德03:45[线路C4]
+https://live2.hztx2020.com/live/14645762_ee3352befd843e4dbc3cb6db6e046ed2.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]法兰克福 VS 多特蒙德03:45[线路C6]
+https://play.aarray.cn/rrty/sd-1-4664524_gqzm.m3u8?auth_key=1796244150-0-0-270b50df5d7ac6fa91402c7c6e7511d4
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [德国杯]法兰克福 VS 多特蒙德03:45[线路C5]
+https://spl.tiyucdn.com/matchlive/516fc423e6878deb5ab7da29620a56fc.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]阿罗萨 VS 塞尔塔04:00[线路Q1]
+https://hello.ooo0ooo.top/live/4673362.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]阿罗萨 VS 塞尔塔04:00[线路C4]
+https://play.aarray.cn/rrty/sd-1-4673362_gqzm.m3u8?auth_key=1796245348-0-0-fd759d2c9a7bde8e0678f3c252097bb0
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]塞斯陶河 VS 比利亚雷亚尔04:00[线路Q1]
+https://hello.ooo0ooo.top/live/4673363.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]瑞欧马加达宏达 VS 马洛卡04:00[线路Q1]
+https://hello.ooo0ooo.top/live/4673364.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]瑞欧马加达宏达 VS 马洛卡04:00[线路C4]
+https://play.aarray.cn/rrty/sd-1-4673364_gqzm.m3u8?auth_key=1796245108-0-0-3b5f9ee294b54dd6ed079e46bc39b09f
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [意杯]科莫 VS 克雷莫纳04:00[线路Q1]
+https://hello.ooo0ooo.top/live/4639282.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [意杯]科莫 VS 克雷莫纳04:00[线路C4]
+https://play.aarray.cn/rrty/hd-zh-1-4639282_gqzm.m3u8?auth_key=1796245108-0-0-20a82626e7c9cb8185634f7bd037bb15
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西杯]施斯达奥 VS 比利亚雷亚尔04:00[线路C4]
+https://play.aarray.cn/rrty/sd-1-4673363_gqzm.m3u8?auth_key=1796245088-0-0-908c5000eb67eeb796960cfbe0482f51
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]阿斯顿维拉 VS 埃弗顿04:15[国内线路⑥]
+http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fwen%2F%3Fid%3Ddfea7a83e06de7b2c46c23f7a6d017c8%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]阿斯顿维拉 VS 埃弗顿04:15[国内线路⑦]
+http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fpao%2F%3Fid%3D45585521%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]阿斯顿维拉 VS 埃弗顿04:15[线路Q1]
+https://hello.ooo0ooo.top/live/4558552.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]阿斯顿维拉 VS 埃弗顿04:15[线路C5]
+https://play.aarray.cn/rrty/hd-zh-1-4558552_gqzm.m3u8?auth_key=1796246069-0-0-1fe4a5c732f0e4a652e1e6d57210f3f6
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]伯恩茅斯 VS 布莱顿04:15[国内线路⑥]
+http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fwen%2F%3Fid%3D6f16b659c43c4a5872df9dac6d0a8ee2%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]伯恩茅斯 VS 布莱顿04:15[国内线路⑦]
+http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fpao%2F%3Fid%3D45585531%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]伯恩茅斯 VS 布莱顿04:15[线路Q1]
+https://hello.ooo0ooo.top/live/4558553.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]伯恩茅斯 VS 布莱顿04:15[线路C5]
+https://play.aarray.cn/rrty/hd-zh-1-4558553_gqzm.m3u8?auth_key=1796245458-0-0-29a0ce6ad01e8258fcbde84fe8e2f408
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]布伦特福德 VS 阿森纳04:15[国内线路⑦]
+http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fwen%2F%3Fid%3Defb95bd3dbe95fa39bb257afa5168341%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]布伦特福德 VS 阿森纳04:15[国内线路⑧]
+http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fpao%2F%3Fid%3D45585551%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]布伦特福德 VS 阿森纳04:15[线路Q1]
+https://hello.ooo0ooo.top/live/4558555.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]布伦特福德 VS 阿森纳04:15[线路C6]
+https://play.aarray.cn/rrty/hd-zh-1-4558555_gqzm.m3u8?auth_key=1796245949-0-0-18d6f2c285075a6566c5581e6e7a7f55
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]布伦特福德 VS 阿森纳04:15[线路C5]
+https://live2.hztx2020.com/live/14040185_d28f33daa229a32e2c80e2b15a687799.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]纽卡斯尔 VS 曼联04:15[国内线路⑦]
+http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fwen%2F%3Fid%3Dba4dbc6c930f4d4f9016cfe888ad6070%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]纽卡斯尔 VS 曼联04:15[国内线路⑧]
+http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fpao%2F%3Fid%3D45585711%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]纽卡斯尔 VS 曼联04:15[线路Q1]
+https://hello.ooo0ooo.top/live/4558571.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]纽卡斯尔 VS 曼联04:15[线路C6]
+https://play.aarray.cn/rrty/hd-zh-1-4558571_gqzm.m3u8?auth_key=1796246029-0-0-fec73e896877893ac1a5e4feab8d12e6
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [英超]纽卡斯尔 VS 曼联04:15[线路C5]
+https://live1.hztx2020.com/live/14040191_45941071d62fc0ad4ed9affb06705797.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西甲]巴塞罗那 VS 马竞04:30[线路C5]
 https://spqncdnct.inter.71edge.com/tslive/l1/c65_ssports_20261117_qyciitzw_720p_chst1_ts_t4/eArmeDDyCiwXXcHVTBoPslLMBQbWmOULEG2OWijFLwz5CnBH0Y64YQF4UaQ1_McSQneXndGivPZKkAjAF_HWumHITLh9d5RAFhAl8x_TEaNFRrsQTfxmphWUJzZqOnM2dZGK3Ao7UOwVXxvEbEbBc-crM73JjKyuIjfZKC3UItKhGFBDbSy4W86hSGAWoN04BcMrGWPJn5SZYQBKTvJRTUkhdC0FCTKW0n-ju_Z2U2KqRngVa61ZEecAASWKUPwMmCNqgutY4E-ytpqlpk3ydA/1d1bd0452097361a8973fbef1fb78f05e/c65_ssports_20261117_qyciitzw_720p_chst1_ts_t4.m3u8?key=0b75c099e55882f45f66dda4930253c6b
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]考文垂 VS 伊普斯维奇04:00[国内线路⑦]
-http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fwen%2F%3Fid%3D7d49fd1f1f48a5d908f03790dfd9de57%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]考文垂 VS 伊普斯维奇04:00[国内线路⑧]
-http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fpao%2F%3Fid%3D45585591%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]考文垂 VS 伊普斯维奇04:00[线路Q1]
-https://hello.ooo0ooo.top/live/4558559.m3u8
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]考文垂 VS 伊普斯维奇04:00[线路C5]
-https://play.aarray.cn/rrty/hd-zh-1-4558559_gqzm.m3u8?auth_key=1796158746-0-0-88a0239d6ddc93d5ef0bb0f768447d55
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]埃斯特雷马杜拉 VS 皇家贝蒂斯04:00[国内线路③]
-http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fwen%2F%3Fid%3Df0a622751d1c56ea01775167a2248422%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]埃斯特雷马杜拉 VS 皇家贝蒂斯04:00[国内线路④]
-http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fpao%2F%3Fid%3D46733491%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]埃斯特雷马杜拉 VS 皇家贝蒂斯04:00[线路Q1]
-https://hello.ooo0ooo.top/live/4673349.m3u8
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]CE欧罗巴 VS 巴列卡诺04:00[国内线路①]
-http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fwen%2F%3Fid%3D11b779826dd4ff0dd9873d2f1f0a6c9d%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]CE欧罗巴 VS 巴列卡诺04:00[线路Q1]
-https://hello.ooo0ooo.top/live/4673351.m3u8
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]CE欧罗巴 VS 巴列卡诺04:00[线路C4]
-https://play.aarray.cn/rrty/sd-1-4673351_gqzm.m3u8?auth_key=1796159724-0-0-233dc2e2d51ae6a43a49e135c80c6ce1
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]卡塔赫纳 VS 埃尔切04:00[国内线路①]
-http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fwen%2F%3Fid%3D5a4fccd9cc528a847f0233e746ba632d%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]卡塔赫纳 VS 埃尔切04:00[线路Q1]
-https://hello.ooo0ooo.top/live/4673350.m3u8
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]卡塔赫纳 VS 埃尔切04:00[线路C4]
-https://play.aarray.cn/rrty/sd-1-4673350_gqzm.m3u8?auth_key=1796159704-0-0-3970369ea9188d406ac7733d1dbeb861
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]努曼西亚 VS 毕尔巴鄂竞技04:00[国内线路①]
-http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fwen%2F%3Fid%3Dcd68bd153a51d1741907d2edda69a000%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]努曼西亚 VS 毕尔巴鄂竞技04:00[线路Q1]
-https://hello.ooo0ooo.top/live/4673352.m3u8
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]努曼西亚 VS 毕尔巴鄂竞技04:00[线路C4]
-https://play.aarray.cn/rrty/sd-1-4673352_gqzm.m3u8?auth_key=1796159629-0-0-b7819ffa47b3eedfe1cd1155ae8f35cf
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]吉纳斯提卡 VS 阿拉维斯04:00[国内线路①]
-http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fwen%2F%3Fid%3D94562b96acb1aa2ee2b6cb7577e0c2b9%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]吉纳斯提卡 VS 阿拉维斯04:00[线路Q1]
-https://hello.ooo0ooo.top/live/4673348.m3u8
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [国王杯]吉纳斯提卡 VS 阿拉维斯04:00[线路C4]
-https://play.aarray.cn/rrty/sd-1-4673348_gqzm.m3u8?auth_key=1796159584-0-0-564240f76ccf59ccc565f75afa735301
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]国际米兰 VS 热那亚04:00[国内线路⑥]
-http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fwen%2F%3Fid%3Deffeefdfb474fd9b94944bbe96f943ab%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]国际米兰 VS 热那亚04:00[国内线路⑦]
-http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fpao%2F%3Fid%3D46466401%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]国际米兰 VS 热那亚04:00[线路Q1]
-https://hello.ooo0ooo.top/live/4646640.m3u8
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]国际米兰 VS 热那亚04:00[线路C4]
-https://live1.hztx2020.com/live/14465101_b87d62bc056e5e78fa1cbeafbb34095b.m3u8
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [足球综合]国际米兰 VS 热那亚04:00[线路C5]
-https://play.aarray.cn/rrty/hd-zh-1-4646640_gqzm.m3u8?auth_key=1796158686-0-0-2a0ef6c7209ded22dd4e0e1b5a5920b4
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西杯]艾斯马度华 VS 皇家贝蒂斯04:00[线路C4]
-https://play.aarray.cn/rrty/sd-1-4673349_gqzm.m3u8?auth_key=1796159290-0-0-1ff99bde6c355d59420a44349de4d46d
-#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [NCAA]佐治亚大学 VS 波士顿学院06:00[线路Q1]
-https://hello.ooo0ooo.top/live/3949762.m3u8
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-02 04:00 [国王杯]托列拿维加 VS 阿拉维斯
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-02 08:00 [NBA常规赛]骑士 VS 步行者
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-02 08:00 [NBA常规赛]76人 VS 灰熊
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-02 08:30 [NBA常规赛]热火 VS 老鹰
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-02 09:00 [NBA常规赛]公牛 VS 尼克斯
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-02 09:30 [NBA常规赛]火箭 VS 猛龙
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-02 10:00 [NBA常规赛]太阳 VS 快船
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-02 11:00 [NBA常规赛]勇士 VS 爵士
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-02 12:00 [NBA常规赛]开拓者 VS 森林狼
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-03 02:00 [西甲第23轮]皇家社会 VS 皇马
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-03 03:30 [英超第13轮]切尔西 VS 水晶宫
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-03 03:30 [英超第13轮]赫尔城 VS 诺丁汉森林
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-03 03:30 [英超第13轮]利物浦 VS 桑德兰
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-03 03:30 [英超第13轮]曼城 VS 利兹联
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-03 04:15 [英超第13轮]阿斯顿维拉 VS 埃弗顿
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-03 04:15 [英超第13轮]伯恩茅斯 VS 布莱顿
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-03 04:15 [英超第13轮]布伦特福德 VS 阿森纳
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-03 04:15 [英超第13轮]纽卡斯尔 VS 曼联
-https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
-#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-03 04:30 [西甲第23轮]巴塞罗那 VS 马竞
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西甲]巴塞罗那 VS 马竞04:30[国内线路⑧]
+http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fwen%2F%3Fid%3D58139052c7265a9326e168bfa330f6d4%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西甲]巴塞罗那 VS 马竞04:30[国内线路⑨]
+http://iptv.cqshushu.com/88kq.php?url=http%3A%2F%2Fplay.sportsteam368.com%2Fplay%2Fpao%2F%3Fid%3D45655991%26id2%3D&token=3ed7dd57fd7ee6ad8e6bef269d9cafc5
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西甲]巴塞罗那 VS 马竞04:30[线路Q1]
+https://hello.ooo0ooo.top/live/4565599.m3u8
+#EXTINF:-1 group-title="WEB(直连)" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", [西甲]巴塞罗那 VS 马竞04:30[线路C6]
+https://play.aarray.cn/rrty/hd-zh-1-4565599_gqzm.m3u8?auth_key=1796247002-0-0-9781e154e77645ec81a57083428c1380
+#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-03 04:00 [国王杯]施斯达奧 VS 比利亚雷亚尔
 https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
 #EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-03 08:00 [NBA常规赛]76人 VS 掘金
 https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
@@ -868,6 +898,26 @@ https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplay
 #EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-05 03:30 [德甲第12轮]拜仁 VS 帕德博恩
 https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
 #EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-05 03:45 [法甲联赛 第13轮]图卢兹 VS 巴黎圣日耳曼
+https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
+#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-05 03:45 [意甲第14轮]博洛尼亚 VS 罗马
+https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
+#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-05 04:00 [西甲第15轮]阿拉维斯 VS 西班牙人
+https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
+#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-05 08:00 [NBA杯1/4决赛]老鹰 VS 76人
+https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
+#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-05 10:30 [NBA杯1/4决赛]独行侠 VS 马刺
+https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
+#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-05 19:35 [CBA常规赛]浙江稠州金租 VS 天津先行者
+https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
+#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-05 19:35 [CBA常规赛]福建晋江 VS 山西汾酒
+https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
+#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-05 19:35 [CBA常规赛]北京控股 VS 北京北汽
+https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
+#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-05 19:35 [CBA常规赛]青岛国信 VS 广州智都集团
+https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
+#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-05 20:30 [英超第14轮]切尔西 VS 利物浦
+https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
+#EXTINF:-1 group-title="未开赛" tvg-logo="https://www.88kanqiu.net/static/img/default.png?t=1795849014", 2026-12-05 21:00 [西甲第15轮]桑坦德竞技 VS 拉科鲁尼亚
 https://sf1-cdn-tos.huoshanstatic.com/obj/media-fe/xgplayer_doc_video/mp4/xgplayer-demo-720p.mp4
 #EXTINF:-1 group-title="公众号" tvg-logo="http://iptv.cqshushu.com/wx.png", 关注【医工学习日志】获取更多
 http://iptv.cqshushu.com/wx.mp4
